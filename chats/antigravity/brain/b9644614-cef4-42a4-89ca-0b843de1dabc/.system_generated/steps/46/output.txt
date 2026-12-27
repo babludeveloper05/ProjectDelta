@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+2.6.0
+---
+/home/samu/Downloads/ProjectDelta/src/db/sqlite.ts:173:  // zero runtime HTTP request for /sql-wasm.wasm (avoids proxy/subpath/CORS errors).
+/home/samu/Downloads/ProjectDelta/vite.config.ts:20:      // Bundles sql.js's sql-wasm.wasm as a lazy base64 JS chunk so browser-local
+/home/samu/Downloads/ProjectDelta/vite.config.ts:21:      // SQLite never relies on an HTTP /sql-wasm.wasm request (avoids proxy/subpath
+/home/samu/Downloads/ProjectDelta/vite.config.ts:32:            new URL('./node_modules/sql.js/dist/sql-wasm.wasm', import.meta.url),

@@ -1,0 +1,93 @@
+I1213 23:54:51.951227      23 server.go:3475] Starting language server process with pid 20656
+I1213 23:54:51.952110      23 workflow_python.go:21] run_workflow Python: interpreter "", embedded true
+I1213 23:54:51.952153      23 server.go:1470] Setting GOMAXPROCS to 2
+I1213 23:54:51.956269      23 server.go:3551] Language server version: 2.40.0
+I1213 23:54:51.956335      23 server.go:1567] Language server will attempt to listen on host localhost
+I1213 23:54:51.959918      23 server.go:1582] Language server listening on random port at 43657 for HTTPS (gRPC)
+I1213 23:54:51.965529      23 server.go:1590] Language server listening on random port at 43943 for HTTP
+W1213 23:54:52.192748      50 cache.go:272] Cache(userInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+I1213 23:54:52.332801      47 store_client.go:779] summary store: starting background reconciliation (trigger=empty_on_open)
+I1213 23:54:52.334858      47 store_client.go:808] summary store: reconcile func returned 0 records, skipping
+I1213 23:54:52.383849      23 server.go:4032] Generated and saved persistent installation UUID: f6a04e7e-f37a-4941-9195-f278b0559d34
+I1213 23:54:52.407214      23 remote_control_naming.go:130] Generated and saved default remote control hostname: fedora-cosmic-bolt
+I1213 23:54:52.407771      23 auth_store.go:196] Using file-based secret storage at /home/samu/.config/antigravity/plugin-secrets.json
+I1213 23:54:52.407809      23 auth_store.go:196] Using file-based secret storage at /home/samu/.config/antigravity/plugin-secrets.json
+W1213 23:54:52.409290      60 cache.go:272] Cache(peopleInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1213 23:54:52.409338      60 errorreport.go:287] error getting token source: You are not logged into Antigravity.
+I1213 23:54:52.412557      64 migrate.go:49] Migration marker /home/samu/.gemini/config/.migrated does not exist. Attempting migration from AppDataDir /home/samu/.gemini/antigravity.
+W1213 23:54:52.412932      23 defaults.go:715] failed to get cs path: cs path /usr/bin/cs invalid
+I1213 23:54:52.412999      23 manager.go:183] Creating trajectory store manager with proto store and SQLite store
+I1213 23:54:52.421611      64 migrate.go:157] Migration complete, marked with /home/samu/.gemini/config/.migrated
+I1213 23:54:52.525898      23 auth_status_telemetry.go:59] [auth-status] rpc=has_auth_token has_token=false
+I1213 23:54:52.533714     121 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1213 23:54:52.533933     121 manager.go:113] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] starting
+I1213 23:54:52.538945     121 project_uris_migration.go:46] Starting ProjectUrisMigration
+I1213 23:54:52.539059     121 manager.go:133] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] completed successfully in 113.248µs
+I1213 23:54:52.547728     121 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1213 23:54:52.548324     121 manager.go:113] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] starting
+I1213 23:54:52.579720     121 plugin_enablement_migration.go:64] Seeded plugin enablement for 1 plugin(s) into config.json
+I1213 23:54:52.579761     121 manager.go:133] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] completed successfully in 27.228893ms
+I1213 23:54:52.594636     121 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1213 23:54:52.594886     121 manager.go:113] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] starting
+I1213 23:54:52.622931     121 manager.go:133] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] completed successfully in 425.054µs
+I1213 23:54:52.623671     121 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1213 23:54:52.623698     121 manager.go:95] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is disabled, skipping entirely
+I1213 23:54:52.623743     121 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1213 23:54:52.623760     121 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1213 23:54:52.623966     121 manager.go:113] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] starting
+I1213 23:54:52.624545     121 manager.go:133] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] completed successfully in 81.004µs
+I1213 23:54:52.624972     121 manager.go:95] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is disabled, skipping entirely
+I1213 23:54:52.624990     121 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] is disabled, skipping entirely
+I1213 23:54:52.625004     121 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
+I1213 23:54:52.949033      23 server.go:2942] Serving UI bundle from embedded assets
+I1213 23:54:52.951012      23 server.go:5810] Wrote hub discovery file: /home/samu/.gemini/antigravity/daemon/hub_43943.json
+I1213 23:54:52.951077      23 server.go:5301] initialized server successfully in 999.530276ms
+I1213 23:54:52.955584     226 server.go:6577] Auth succeeded, refreshing features and managers
+I1213 23:54:52.955963     226 server.go:6622] State refresh took 0ms
+I1213 23:54:52.956034     226 server.go:6645] [RemoteControl] Subscription callback triggered.
+I1213 23:54:52.970054     226 server.go:7912] [RemoteControl] RemoteControlEnabled value: false
+I1213 23:54:52.970107     226 server.go:9148] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1213 23:54:52.970123     226 server.go:7985] [RemoteControl] Resolved target URL: "" (enterprise=false)
+I1213 23:54:52.970181     226 server.go:6687] Retroactive projects migration enabled: false
+I1213 23:54:52.971577     233 server.go:6645] [RemoteControl] Subscription callback triggered.
+I1213 23:54:52.973402     233 server.go:7912] [RemoteControl] RemoteControlEnabled value: false
+I1213 23:54:52.973449     233 server.go:9148] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1213 23:54:52.973466     233 server.go:7985] [RemoteControl] Resolved target URL: "" (enterprise=false)
+I1213 23:54:52.973718     226 projects_migration.go:597] No conversations found, marking projects migration as complete
+I1213 23:54:52.974533     226 profiler.go:261] Continuous pprof profiling is disabled.
+I1213 23:54:52.974748     233 server.go:6645] [RemoteControl] Subscription callback triggered.
+I1213 23:54:52.974846     264 reconcile_summaries.go:127] [Summaries] reconcile checked 0 conversations, restored 0, cached 0, skipped 0, dropped 0, pruned 0, cancelled false in 0ms (resident: 0 -> 0)
+I1213 23:54:52.975146     271 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1213 23:54:52.975420     271 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1213 23:54:52.975444     271 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1213 23:54:52.975581     271 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1213 23:54:52.975598     271 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1213 23:54:52.976265     271 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1213 23:54:52.976312     271 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1213 23:54:52.976334     271 manager.go:95] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is disabled, skipping entirely
+I1213 23:54:52.976388     271 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1213 23:54:52.976400     271 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1213 23:54:52.976555     271 manager.go:107] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1213 23:54:52.976578     271 manager.go:95] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is disabled, skipping entirely
+I1213 23:54:52.976604     271 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] is disabled, skipping entirely
+I1213 23:54:52.976629     271 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
+I1213 23:54:52.986817     233 server.go:7912] [RemoteControl] RemoteControlEnabled value: false
+I1213 23:54:52.986868     233 server.go:9148] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1213 23:54:52.986886     233 server.go:7985] [RemoteControl] Resolved target URL: "" (enterprise=false)
+I1213 23:54:52.986914     233 server.go:6645] [RemoteControl] Subscription callback triggered.
+I1213 23:54:52.991489     233 server.go:7912] [RemoteControl] RemoteControlEnabled value: false
+I1213 23:54:52.991538     233 server.go:9148] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1213 23:54:52.991554     233 server.go:7985] [RemoteControl] Resolved target URL: "" (enterprise=false)
+I1213 23:54:58.193603     313 auth_status_telemetry.go:82] [auth-status] reason=no_token rpc=get_auth_status valid=false
+I1213 23:55:02.771942     469 login_telemetry.go:221] [auth-login] attempt=1 step=started
+I1213 23:55:02.773377     475 login_telemetry.go:221] [auth-login] attempt=1 step=listener_bound listener_mode=dual_stack session_mode=loopback
+W1213 23:55:02.772883     473 cache.go:272] Cache(userInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+W1213 23:55:02.772989     474 cache.go:272] Cache(userInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+I1213 23:55:02.775517     475 login_telemetry.go:221] [auth-login] attempt=1 step=browser_open_requested browser_open_result=started browser_open_via=ide_host_stdout
+I1213 23:55:18.483048     517 login_telemetry.go:309] [auth-login] attempt=1 step=callback_received ms_to_callback=15711
+I1213 23:55:19.271199     469 login_telemetry.go:330] [auth-login] attempt=1 step=code_exchanged ms_code_exchanged=16499
+I1213 23:55:20.490266     534 http_helpers.go:816] URL: https://cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x3f15823fa94ac8c8
+I1213 23:55:20.727069     469 login_telemetry.go:434] [auth-login] attempt=1 done browser_open_result=started browser_open_via=ide_host_stdout error_kind=ineligible error_stage=validate failure_kind=ineligible last_step=code_exchanged listener_mode=dual_stack loopback_conn=callback_hit ms_code_exchanged=16499 ms_to_callback=15711 ms_total=17913 outcome=error session_mode=loopback
+I1213 23:55:24.953346     560 http_helpers.go:816] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xbf72075cbbd654c8
+I1213 23:55:30.096944     576 auth_status_telemetry.go:59] [auth-status] rpc=has_auth_token has_token=true
+I1213 23:55:30.375939     598 auth_status_telemetry.go:59] [auth-status] rpc=has_auth_token has_token=false

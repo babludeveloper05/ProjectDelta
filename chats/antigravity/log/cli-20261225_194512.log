@@ -1,0 +1,188 @@
+I1225 19:45:12.907806      10 server.go:4119] Starting language server process with pid 11408
+I1225 19:45:12.908490      10 workflow_python.go:21] run_workflow Python: interpreter "", embedded true
+I1225 19:45:12.908532      10 server.go:1739] Setting GOMAXPROCS to 2
+I1225 19:45:12.918162      10 server.go:4195] Language server version: 2.43.0
+I1225 19:45:12.918225      10 server.go:1836] Language server will attempt to listen on host localhost
+I1225 19:45:12.919273      10 server.go:1863] Language server listening on fixed port at 43579 for HTTP
+I1225 19:45:13.316103      10 plugin_admin_controls.go:120] [Plugin Policy] Starting from none policy 0685a361e98c4b33b9c0c09aa674a3a2dc6b47e4b9f242d519262b776f2b9069; plugins start disabled: false (0 startup markers)
+I1225 19:45:13.478447      63 store_client.go:1363] summary store: starting background reconciliation (trigger=startup)
+I1225 19:45:13.486408      10 auth_store.go:196] Using file-based secret storage at /home/samu/.config/antigravity/plugin-secrets.json
+I1225 19:45:13.486460      10 auth_store.go:196] Using file-based secret storage at /home/samu/.config/antigravity/plugin-secrets.json
+W1225 19:45:13.488351      10 defaults.go:699] failed to get cs path: cs path /usr/bin/cs invalid
+I1225 19:45:13.488420      10 manager.go:193] Creating trajectory store manager with proto store and SQLite store
+I1225 19:45:13.531809      63 store_client.go:1448] summary store: reconciliation complete, synced 1 records
+I1225 19:45:13.729418     112 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1225 19:45:13.731638     112 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:45:13.731684     112 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1225 19:45:13.731837     112 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:45:13.731856     112 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1225 19:45:13.732007     112 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:45:14.459813      10 server.go:3398] Serving UI bundle from embedded assets
+I1225 19:45:14.460516      10 server.go:6750] Wrote hub discovery file: /home/samu/.gemini/antigravity/daemon/hub_43579.json
+I1225 19:45:14.460553      10 server.go:6100] initialized server successfully in 1.552259245s
+I1225 19:45:14.506849     151 auth_status_telemetry.go:60] [auth-status] rpc=has_auth_token has_token=true
+I1225 19:45:14.506931     151 server.go:7678] Auth succeeded, refreshing features and managers
+I1225 19:45:15.814419      40 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xa26c0a2b4f92b34a
+I1225 19:45:16.986458      56 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x19f5dc027c70ea97
+I1225 19:45:17.147579      51 code_assist_client.go:1551] UseAICodeMendel routing switch changed: false -> true
+I1225 19:45:17.152733      51 code_assist_client.go:1666] ShadowCallAICodeFetchLicenses switch changed: false -> true
+I1225 19:45:17.152772      51 gzip.go:49] GzipRequestMinBytes changed: 0 -> 1024
+W1225 19:45:17.201085     112 lin_plugin_migration.go:120] LinPluginMigration: depot path "/google/src/files/head/depot/google3/learning/agents/jetski/lin" is not accessible, will retry on next pass: stat /google/src/files/head/depot/google3/learning/agents/jetski/lin: no such file or directory
+I1225 19:45:17.201191     112 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1225 19:45:17.201290     112 manager.go:98] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is enabled
+I1225 19:45:17.201641     112 manager.go:107] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:45:17.201701     112 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1225 19:45:17.201738     112 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1225 19:45:17.201920     112 manager.go:107] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:45:17.202002     112 manager.go:98] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is enabled
+I1225 19:45:17.202201     112 manager.go:107] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:45:17.202278     112 manager.go:98] Migration [MIGRATION_ID_SPLIT_ROBOTICS_PLUGIN] is enabled
+I1225 19:45:17.203874     112 manager.go:107] Migration [MIGRATION_ID_SPLIT_ROBOTICS_PLUGIN] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:45:17.203911     112 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] is disabled, skipping entirely
+I1225 19:45:17.203925     112 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
+I1225 19:45:17.203957     151 server.go:7729] State refresh took 2696ms
+I1225 19:45:17.204143     151 server.go:7754] [RemoteControl] Subscription callback triggered.
+I1225 19:45:17.701074     151 server.go:10035] [RemoteControl] RemoteControlEnabled value: false
+I1225 19:45:17.701696     151 server.go:11751] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1225 19:45:17.701719     151 server.go:10138] [RemoteControl] Resolved target URL: "" (enterprise=false)
+I1225 19:45:17.701881     151 server.go:7797] Retroactive projects migration enabled: true
+I1225 19:45:17.702534     151 projects_migration.go:571] Projects migration already started or completed, skipping
+I1225 19:45:17.792004     286 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1225 19:45:17.792525     286 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:45:17.792552     286 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1225 19:45:17.792704     286 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:45:17.792722     286 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1225 19:45:17.792883     286 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+W1225 19:45:17.792996     286 lin_plugin_migration.go:120] LinPluginMigration: depot path "/google/src/files/head/depot/google3/learning/agents/jetski/lin" is not accessible, will retry on next pass: stat /google/src/files/head/depot/google3/learning/agents/jetski/lin: no such file or directory
+I1225 19:45:17.793020     286 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1225 19:45:17.793076     286 manager.go:98] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is enabled
+I1225 19:45:17.793231     286 manager.go:107] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:45:17.793297     286 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1225 19:45:17.793314     286 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1225 19:45:17.793560     286 manager.go:107] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:45:17.793637     286 manager.go:98] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is enabled
+I1225 19:45:17.793830     286 manager.go:107] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:45:17.793898     286 manager.go:98] Migration [MIGRATION_ID_SPLIT_ROBOTICS_PLUGIN] is enabled
+I1225 19:45:17.794055     286 manager.go:107] Migration [MIGRATION_ID_SPLIT_ROBOTICS_PLUGIN] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:45:17.794088     286 manager.go:98] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] is enabled
+I1225 19:45:17.794271     286 manager.go:107] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:45:17.794288     286 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
+I1225 19:45:17.779939     151 profiler.go:261] Continuous pprof profiling is disabled.
+I1225 19:45:17.749569     273 reconcile_summaries.go:127] [Summaries] reconcile checked 1 conversations, restored 0, cached 1, skipped 0, dropped 0, pruned 0, cancelled false in 32ms (resident: 0 -> 0)
+I1225 19:45:17.888268     283 plugin_policy_holder.go:622] [Plugin Policy] starting (none) -> unmanaged (none), policy 0685a361e98c4b33b9c0c09aa674a3a2dc6b47e4b9f242d519262b776f2b9069
+I1225 19:45:17.888920     267 server.go:7754] [RemoteControl] Subscription callback triggered.
+I1225 19:45:18.068868     277 auth_status_telemetry.go:83] [auth-status] rpc=get_auth_status valid=true
+I1225 19:45:18.127289     267 server.go:10035] [RemoteControl] RemoteControlEnabled value: false
+I1225 19:45:18.127341     267 server.go:11751] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1225 19:45:18.127379     267 server.go:10138] [RemoteControl] Resolved target URL: "" (enterprise=false)
+I1225 19:45:58.325708     166 server.go:6872] Got signal terminated, shutting down
+I1225 19:45:58.911832     958 server.go:6959] Language server shutting down
+I1225 19:45:58.920025     958 server.go:6528] Deleted discovery file: /home/samu/.gemini/antigravity/daemon/hub_43579.json
+I1225 19:45:59.268426     958 server.go:7036] Waiting for migrations to complete to prevent partial migration state...
+E1225 19:45:59.413094      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413189      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413200      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413212      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413223      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413233      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413242      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413262      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413273      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413283      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413304      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413316      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413325      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413344      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413359      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413368      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413377      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413386      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413395      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413403      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413416      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413425      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413433      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413442      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413450      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413459      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413468      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413479      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413490      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413510      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413526      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413536      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413544      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413556      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413564      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413573      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413581      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413595      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413606      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413618      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413627      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413635      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413644      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413658      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413669      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413680      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413689      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413698      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413710      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413722      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413731      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413740      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413749      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413758      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413767      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413786      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413798      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413808      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413817      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413828      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413840      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413849      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413857      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413868      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413880      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413889      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413897      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413912      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413923      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413932      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413941      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413961      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413973      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413982      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413990      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.413999      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414016      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414025      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414034      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414060      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414074      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414084      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414095      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414108      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414119      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414129      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414137      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414146      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414171      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414182      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414194      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414206      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414215      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414224      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414236      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414254      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414264      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414273      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414281      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414294      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414304      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414317      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414326      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414335      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414346      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414358      96 file_watcher.go:194] skipping empty or temp file: 
+E1225 19:45:59.414367      96 file_watcher.go:194] skipping empty or temp file: 

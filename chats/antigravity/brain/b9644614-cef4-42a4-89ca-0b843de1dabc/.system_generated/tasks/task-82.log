@@ -1,0 +1,26 @@
+bun install v1.4.5 (a7733435c)
+  🚚 fraction.js...   🚚 @tailwindcss/oxide...   🚚 graceful-fs...   🚚 seroval-plugins...   🚚 tapable...   🚚 @tailwindcss/node...   🚚 magic-string...   🚚 tsx...   🚚 rolldown...   🚚 @types/emscripten...   🚚 seroval...   📦 Installing [58/84]   🚚 @types/node...   🚚 @solidjs/compiler...   🚚 @tailwindcss/vite...   🚚 typescript...   🚚 @tybys/wasm-util...   🚚 vite...   🚚 @oxc-project/types...   🚚 @napi-rs/wasm-runtime...   🚚 @solidjs/web...   🚚 @solidjs/web...   🚚 zod...   🚚 @tailwindcss/oxide-wasm32-wasi...   📦 Installing [74/84]   🚚 @tailwindcss/oxide-linux-x64-gnu...   🚚 @solidjs/compiler-wasm32-wasi...   🚚 @solidjs/compiler-wasm32-wasi...   🚚 @solidjs/compiler-linux-x64-gnu...   🚚 sql.js...   🚚 @rolldown/binding-linux-x64-gnu...   📦 Installing [83/84]   🔒 Saving lockfile... 
++ @types/node@22.20.8
++ autoprefixer@10.7.1
++ esbuild@0.25.12
++ tailwindcss@4.3.5
++ tsx@4.23.16
++ typescript@7.1.2
++ @solidjs/router@2.0.1
++ @solidjs/vite-plugin@3.0.1
++ @solidjs/web@2.0.6
++ @tailwindcss/vite@4.3.5
++ @types/sql.js@1.16.1
++ clsx@2.1.1
++ dotenv@17.4.2
++ smooothy@0.0.35
++ solid-js@2.0.6
++ sql.js@1.17.0
++ tailwind-merge@3.7.3
++ tw-animate-css@1.5.0
++ vite@8.4.5
++ zod@4.6.7
++ zustand@5.1.1
+
+84 packages installed [13.03s]
+Removed: 3

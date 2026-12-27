@@ -1,0 +1,137 @@
+Command exited with code 0.
+
+Command output:
+total 108
+drwxr-xr-x. 1 samu samu   238 Dec 25 19:31 .
+drwxrwxrwx. 4 samu samu    80 Dec 25 19:34 ..
+drwxrwxr-x. 1 samu samu    18 Dec 25 14:00 .aistudio
+-rw-rw-r--. 1 samu samu 74472 Dec 25 14:00 bun.lock
+-rw-rw-r--. 1 samu samu   178 Dec 25 14:00 .env.example
+-rw-rw-r--. 1 samu samu    73 Dec 25 14:00 .gitignore
+-rw-rw-r--. 1 samu samu  1748 Dec 25 14:00 index.html
+-rw-rw-r--. 1 samu samu   154 Dec 25 14:00 metadata.json
+-rw-rw-r--. 1 samu samu  1018 Dec 25 14:00 package.json
+drwxrwxr-x. 1 samu samu   456 Dec 25 14:00 public
+-rw-rw-r--. 1 samu samu   542 Dec 25 14:00 README.md
+drwxrwxr-x. 1 samu samu   198 Dec 25 14:00 src
+-rw-rw-r--. 1 samu samu   767 Dec 25 14:00 tsconfig.json
+-rw-rw-r--. 1 samu samu  2820 Dec 25 14:00 vite.config.ts
+/home/samu/Downloads/ProjectDelta
+/home/samu/Downloads/ProjectDelta/bun.lock
+/home/samu/Downloads/ProjectDelta/index.html
+/home/samu/Downloads/ProjectDelta/metadata.json
+/home/samu/Downloads/ProjectDelta/package.json
+/home/samu/Downloads/ProjectDelta/public
+/home/samu/Downloads/ProjectDelta/public/robots.txt
+/home/samu/Downloads/ProjectDelta/public/version.txt
+/home/samu/Downloads/ProjectDelta/public/manifest.webmanifest
+/home/samu/Downloads/ProjectDelta/public/sw.js
+/home/samu/Downloads/ProjectDelta/public/assets
+/home/samu/Downloads/ProjectDelta/public/assets/aistudio
+/home/samu/Downloads/ProjectDelta/public/apple-icon.png
+/home/samu/Downloads/ProjectDelta/public/favicon.svg
+/home/samu/Downloads/ProjectDelta/public/icon-dark-32x32.png
+/home/samu/Downloads/ProjectDelta/public/icon-512.png
+/home/samu/Downloads/ProjectDelta/public/icon-192.png
+/home/samu/Downloads/ProjectDelta/public/icon-maskable-192.png
+/home/samu/Downloads/ProjectDelta/public/icon-light-32x32.png
+/home/samu/Downloads/ProjectDelta/public/icon-maskable-512.png
+/home/samu/Downloads/ProjectDelta/public/icon-maskable.svg
+/home/samu/Downloads/ProjectDelta/public/icon.svg
+/home/samu/Downloads/ProjectDelta/public/logo.svg
+/home/samu/Downloads/ProjectDelta/public/sql-wasm.wasm
+/home/samu/Downloads/ProjectDelta/README.md
+/home/samu/Downloads/ProjectDelta/src
+/home/samu/Downloads/ProjectDelta/src/App.tsx
+/home/samu/Downloads/ProjectDelta/src/api
+/home/samu/Downloads/ProjectDelta/src/api/contracts
+/home/samu/Downloads/ProjectDelta/src/components
+/home/samu/Downloads/ProjectDelta/src/components/achievements-section.tsx
+/home/samu/Downloads/ProjectDelta/src/components/charts
+/home/samu/Downloads/ProjectDelta/src/components/bento.tsx
+/home/samu/Downloads/ProjectDelta/src/components/dashboard
+/home/samu/Downloads/ProjectDelta/src/components/icons
+/home/samu/Downloads/ProjectDelta/src/components/layout
+/home/samu/Downloads/ProjectDelta/src/components/experience-section.tsx
+/home/samu/Downloads/ProjectDelta/src/components/ui
+/home/samu/Downloads/ProjectDelta/src/components/use-achievements.solid.ts
+/home/samu/Downloads/ProjectDelta/src/components/widgets
+/home/samu/Downloads/ProjectDelta/src/components/notes
+/home/samu/Downloads/ProjectDelta/src/app
+/home/samu/Downloads/ProjectDelta/src/app/Layout.tsx
+/home/samu/Downloads/ProjectDelta/src/data
+/home/samu/Downloads/ProjectDelta/src/data/backup
+/home/samu/Downloads/ProjectDelta/src/data/content
+/home/samu/Downloads/ProjectDelta/src/data/definitions
+/home/samu/Downloads/ProjectDelta/src/data/widget-packages
+/home/samu/Downloads/ProjectDelta/src/domain
+/home/samu/Downloads/ProjectDelta/src/domain/achievements.ts
+/home/samu/Downloads/ProjectDelta/src/domain/game-progression.test.ts
+/home/samu/Downloads/ProjectDelta/src/domain/game-progression.ts
+/home/samu/Downloads/ProjectDelta/src/domain/self-stats.ts
+/home/samu/Downloads/ProjectDelta/src/features
+/home/samu/Downloads/ProjectDelta/src/features/focus
+/home/samu/Downloads/ProjectDelta/src/features/learning
+/home/samu/Downloads/ProjectDelta/src/features/profile
+/home/samu/Downloads/ProjectDelta/src/features/library
+/home/samu/Downloads/ProjectDelta/src/features/tests
+/home/samu/Downloads/ProjectDelta/src/features/media-player
+/home/samu/Downloads/ProjectDelta/src/lib
+/home/samu/Downloads/ProjectDelta/src/lib/icon-type.ts
+/home/samu/Downloads/ProjectDelta/src/lib/routes.test.ts
+/home/samu/Downloads/ProjectDelta/src/lib/routes.ts
+/home/samu/Downloads/ProjectDelta/src/lib/theme
+/home/samu/Downloads/ProjectDelta/src/lib/navigation.ts
+/home/samu/Downloads/ProjectDelta/src/lib/solid
+/home/samu/Downloads/ProjectDelta/src/lib/sound.ts
+/home/samu/Downloads/ProjectDelta/src/lib/toast.tsx
+/home/samu/Downloads/ProjectDelta/src/lib/utils.ts
+/home/samu/Downloads/ProjectDelta/src/lib/xp-celebration.tsx
+/home/samu/Downloads/ProjectDelta/src/main.tsx
+/home/samu/Downloads/ProjectDelta/src/pages
+/home/samu/Downloads/ProjectDelta/src/pages/doubts.tsx
+/home/samu/Downloads/ProjectDelta/src/pages/analytics.tsx
+/home/samu/Downloads/ProjectDelta/src/pages/focus.tsx
+/home/samu/Downloads/ProjectDelta/src/pages/home.tsx
+/home/samu/Downloads/ProjectDelta/src/pages/learning.tsx
+/home/samu/Downloads/ProjectDelta/src/pages/notes.tsx
+/home/samu/Downloads/ProjectDelta/src/pages/playground.tsx
+/home/samu/Downloads/ProjectDelta/src/pages/syllabus.tsx
+/home/samu/Downloads/ProjectDelta/src/pages/profile.tsx
+/home/samu/Downloads/ProjectDelta/src/pages/tests.tsx
+/home/samu/Downloads/ProjectDelta/src/platform
+/home/samu/Downloads/ProjectDelta/src/platform/core
+/home/samu/Downloads/ProjectDelta/src/platform/packages
+/home/samu/Downloads/ProjectDelta/src/platform/schemas
+/home/samu/Downloads/ProjectDelta/src/platform/pages
+/home/samu/Downloads/ProjectDelta/src/platform/widgets
+/home/samu/Downloads/ProjectDelta/src/platform/runtime.ts
+/home/samu/Downloads/ProjectDelta/src/services
+/home/samu/Downloads/ProjectDelta/src/services/focus.service.solid.ts
+/home/samu/Downloads/ProjectDelta/src/services/learning
+/home/samu/Downloads/ProjectDelta/src/services/packages.service.solid.ts
+/home/samu/Downloads/ProjectDelta/src/state
+/home/samu/Downloads/ProjectDelta/src/state/media.solid.ts
+/home/samu/Downloads/ProjectDelta/src/state/install.solid.ts
+/home/samu/Downloads/ProjectDelta/src/state/page-scrolled.solid.ts
+/home/samu/Downloads/ProjectDelta/src/state/palette-state.solid.ts
+/home/samu/Downloads/ProjectDelta/src/state/store.solid.ts
+/home/samu/Downloads/ProjectDelta/src/state/store.ts
+/home/samu/Downloads/ProjectDelta/src/state/playground-mode.solid.ts
+/home/samu/Downloads/ProjectDelta/src/state/workspace-links.solid.ts
+/home/samu/Downloads/ProjectDelta/src/vite-env.d.ts
+/home/samu/Downloads/ProjectDelta/src/styles
+/home/samu/Downloads/ProjectDelta/src/styles/app.css
+/home/samu/Downloads/ProjectDelta/src/db
+/home/samu/Downloads/ProjectDelta/src/db/schema.ts
+/home/samu/Downloads/ProjectDelta/src/db/idb.ts
+/home/samu/Downloads/ProjectDelta/src/db/sqlite.ts
+/home/samu/Downloads/ProjectDelta/src/db/seed.ts
+/home/samu/Downloads/ProjectDelta/tsconfig.json
+/home/samu/Downloads/ProjectDelta/vite.config.ts
+/home/samu/Downloads/ProjectDelta/.aistudio
+/home/samu/Downloads/ProjectDelta/.aistudio/artifacts
+/home/samu/Downloads/ProjectDelta/.aistudio/artifacts/brain
+/home/samu/Downloads/ProjectDelta/.env.example
+fatal: not a git repository (or any parent up to mount point /home/samu/Downloads)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).

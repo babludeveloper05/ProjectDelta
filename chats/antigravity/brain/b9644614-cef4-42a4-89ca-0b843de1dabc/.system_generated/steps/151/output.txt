@@ -1,0 +1,26 @@
+Command exited with code 0.
+
+Command output:
+/home/samu/Downloads/ProjectDelta/src/features/focus/FocusPage.tsx:203:  // --- document.title mirror ------------------------------------------------
+/home/samu/Downloads/ProjectDelta/src/features/focus/FocusPage.tsx:210:      const prev = document.title
+/home/samu/Downloads/ProjectDelta/src/features/focus/FocusPage.tsx:211:      document.title = `▸ ${mmss} · Focus — Project Delta`
+/home/samu/Downloads/ProjectDelta/src/features/focus/FocusPage.tsx:213:        document.title = prev
+/home/samu/Downloads/ProjectDelta/src/pages/profile.tsx:190:                document.title = 'Profile — Project Delta'
+---
+/home/samu/Downloads/ProjectDelta/src/domain/achievements.ts:15:  focusSessionsTotal: number
+/home/samu/Downloads/ProjectDelta/src/domain/achievements.ts:32:  focusSessionsTotal: number
+/home/samu/Downloads/ProjectDelta/src/domain/achievements.ts:67:    focusSessionsTotal: s.focusSessionsTotal,
+/home/samu/Downloads/ProjectDelta/src/domain/achievements.ts:104:  'ach-18': (st) => st.focusSessionsTotal / 4, // Deep Focus — 4 focus sessions
+/home/samu/Downloads/ProjectDelta/src/domain/game-progression.test.ts:65:    focusSessionsToday: 1,
+/home/samu/Downloads/ProjectDelta/src/domain/game-progression.ts:332:  focusSessionsToday: number
+/home/samu/Downloads/ProjectDelta/src/domain/game-progression.ts:350:      current: Math.min(1, input.focusSessionsToday),
+/home/samu/Downloads/ProjectDelta/src/domain/game-progression.ts:354:      completed: input.focusSessionsToday >= 1,
+/home/samu/Downloads/ProjectDelta/src/features/focus/FocusPage.tsx:498:                <span>{app.focusSessionsToday} done today</span>
+/home/samu/Downloads/ProjectDelta/src/features/focus/FocusPage.tsx:764:              <StatTile icon={ListChecks} label="Sessions today" value={String(app.focusSessionsToday)} suffix="" barPct={null} />
+/home/samu/Downloads/ProjectDelta/src/components/widgets/WidgetFocusTimer.tsx:353:		const mod = app.focusSessionsToday % r
+/home/samu/Downloads/ProjectDelta/src/components/widgets/WidgetFocusTimer.tsx:355:		if (inBreak() && breakKind() === 'long' && app.focusSessionsToday > 0 && mod === 0) return r
+/home/samu/Downloads/ProjectDelta/src/components/widgets/WidgetFocusTimer.tsx:360:	const nextBreakKind = createMemo(() => nextBreakKindFor(app.focusSessionsToday, rounds(), true))
+/home/samu/Downloads/ProjectDelta/src/components/widgets/WidgetFocusTimer.tsx:471:										{app.focusSessionsToday} done
+/home/samu/Downloads/ProjectDelta/src/components/widgets/WidgetFocusTimer.tsx:715:											{app.focusSessionsToday} done today
+/home/samu/Downloads/ProjectDelta/src/components/widgets/WidgetFocusTimer.tsx:767:												{app.focusSessionsToday} done
+/home/samu/Downloads/ProjectDelta/src/components/widgets/WidgetFocusTimer.tsx:778:								R{currentRound()}/{rounds()} · {app.focusLenMin}/{shortBreakMin()}m · {app.focusSessionsToday} done

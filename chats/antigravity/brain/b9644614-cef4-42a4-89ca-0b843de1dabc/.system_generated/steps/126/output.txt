@@ -1,0 +1,34 @@
+Command exited with code 0.
+
+Command output:
+193:      color-mix(in oklch, var(--card) 96%, oklch(1 0 0) 2%),
+194:      color-mix(in oklch, var(--card) 94%, oklch(0 0 0) 4%)
+198:    background: color-mix(in oklch, oklch(0.175 0 0) 97%, transparent);
+228:    color: color-mix(in oklch, var(--muted-foreground) 90%, transparent);
+234:      radial-gradient(58% 24% at 50% 0%, color-mix(in oklch, var(--tint-wash) 75%, transparent), transparent 70%),
+287:    background: color-mix(in oklch, var(--tint-signal) 13%, transparent);
+289:    box-shadow: inset 0 0 0 1px color-mix(in oklch, var(--tint-signal) 28%, transparent);
+293:    background: color-mix(in oklch, var(--tint-signal) 20%, transparent);
+294:    box-shadow: inset 0 0 0 1px color-mix(in oklch, var(--tint-signal) 42%, transparent);
+318:    text-wrap: balance;
+325:      radial-gradient(90% 95% at 96% 4%, color-mix(in oklch, var(--thumb-color, var(--tint-signal)) 16%, transparent), transparent 60%),
+344:      radial-gradient(40% 35% at 10% 100%, color-mix(in oklch, var(--tint-wash) 45%, transparent), transparent 70%),
+434:  0% { box-shadow: 0 0 0 0 color-mix(in oklch, currentColor 48%, transparent); }
+465:  animation-duration: 0.01ms !important;
+467:  transition-duration: 0.01ms !important;
+477:@media (prefers-reduced-motion: reduce) {
+481:    animation-duration: 0.01ms !important;
+483:    transition-duration: 0.01ms !important;
+732:    radial-gradient(40% 38% at 50% 45%, color-mix(in oklch, var(--tint-signal) 8%, oklch(0.14 0 0)) 0%, transparent 72%),
+948:  color: color-mix(in oklch, var(--tint-signal) 90%, oklch(1 0 0));
+1123:    radial-gradient(120% 100% at 50% 0%, color-mix(in oklch, var(--tint-signal) 15%, transparent), transparent 65%),
+1124:    color-mix(in oklch, var(--tint-signal) 7%, oklch(0.085 0 0 / 0.8));
+1126:  border: 1px solid color-mix(in oklch, var(--tint-signal) 40%, transparent);
+1129:    0 0 28px -12px color-mix(in oklch, var(--tint-signal) 34%, transparent);
+1142:  box-shadow: 0 0 34px -8px color-mix(in oklch, var(--tint-signal) 52%, transparent);
+1153:    color-mix(in oklch, var(--tint-signal) 26%, transparent) 50%,
+1596:@media (prefers-reduced-motion: reduce) {
+3286:@media (prefers-reduced-motion: reduce) {
+---
+/home/samu/Downloads/ProjectDelta/src/styles/app.css:20
+/home/samu/Downloads/ProjectDelta/src/components/dashboard/QuestHub.tsx:1

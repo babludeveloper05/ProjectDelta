@@ -1,0 +1,118 @@
+I1225 19:46:13.404178      24 server.go:4119] Starting language server process with pid 11614
+I1225 19:46:13.455313      24 workflow_python.go:21] run_workflow Python: interpreter "", embedded true
+I1225 19:46:13.455379      24 server.go:1739] Setting GOMAXPROCS to 2
+I1225 19:46:13.479499      24 server.go:4195] Language server version: 2.43.0
+I1225 19:46:13.479570      24 server.go:1836] Language server will attempt to listen on host localhost
+I1225 19:46:13.496625      24 server.go:1863] Language server listening on fixed port at 35767 for HTTP
+I1225 19:46:13.787897      24 plugin_admin_controls.go:120] [Plugin Policy] Starting from none policy 0685a361e98c4b33b9c0c09aa674a3a2dc6b47e4b9f242d519262b776f2b9069; plugins start disabled: false (0 startup markers)
+I1225 19:46:13.916798      61 store_client.go:1363] summary store: starting background reconciliation (trigger=startup)
+I1225 19:46:13.960586      24 auth_store.go:196] Using file-based secret storage at /home/samu/.config/antigravity/plugin-secrets.json
+I1225 19:46:13.960663      24 auth_store.go:196] Using file-based secret storage at /home/samu/.config/antigravity/plugin-secrets.json
+W1225 19:46:13.961570      24 defaults.go:699] failed to get cs path: cs path /usr/bin/cs invalid
+I1225 19:46:13.961633      24 manager.go:193] Creating trajectory store manager with proto store and SQLite store
+I1225 19:46:13.980171     110 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1225 19:46:13.982751     110 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:46:13.982816     110 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1225 19:46:13.982990     110 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:46:13.983009     110 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1225 19:46:13.987391     110 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:46:13.987492      61 store_client.go:1448] summary store: reconciliation complete, synced 1 records
+I1225 19:46:14.791941      24 server.go:3398] Serving UI bundle from embedded assets
+I1225 19:46:14.886112     159 auth_status_telemetry.go:60] [auth-status] rpc=has_auth_token has_token=true
+I1225 19:46:14.886846     159 server.go:7678] Auth succeeded, refreshing features and managers
+I1225 19:46:14.900941      24 server.go:6750] Wrote hub discovery file: /home/samu/.gemini/antigravity/daemon/hub_35767.json
+I1225 19:46:14.901031      24 server.go:6100] initialized server successfully in 1.446491483s
+I1225 19:46:16.538847      12 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x7f8d6181f5c24f47
+I1225 19:46:18.076466      53 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xbd87c8ac0a1d3d8d
+I1225 19:46:18.168687      46 code_assist_client.go:1551] UseAICodeMendel routing switch changed: false -> true
+I1225 19:46:18.170472      46 code_assist_client.go:1666] ShadowCallAICodeFetchLicenses switch changed: false -> true
+I1225 19:46:18.170510      46 gzip.go:49] GzipRequestMinBytes changed: 0 -> 1024
+W1225 19:46:18.171508     110 lin_plugin_migration.go:120] LinPluginMigration: depot path "/google/src/files/head/depot/google3/learning/agents/jetski/lin" is not accessible, will retry on next pass: stat /google/src/files/head/depot/google3/learning/agents/jetski/lin: no such file or directory
+I1225 19:46:18.171539     110 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1225 19:46:18.171607     110 manager.go:98] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is enabled
+I1225 19:46:18.173128     110 manager.go:107] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:46:18.181451     110 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1225 19:46:18.181536     110 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1225 19:46:18.182399     110 manager.go:107] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:46:18.182509     110 manager.go:98] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is enabled
+I1225 19:46:18.182695     110 manager.go:107] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:46:18.182785     110 manager.go:98] Migration [MIGRATION_ID_SPLIT_ROBOTICS_PLUGIN] is enabled
+I1225 19:46:18.182971     110 manager.go:107] Migration [MIGRATION_ID_SPLIT_ROBOTICS_PLUGIN] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:46:18.182991     110 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] is disabled, skipping entirely
+I1225 19:46:18.183005     110 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
+I1225 19:46:18.183043     159 server.go:7729] State refresh took 3296ms
+I1225 19:46:18.183206     159 server.go:7754] [RemoteControl] Subscription callback triggered.
+I1225 19:46:18.505185     159 server.go:10035] [RemoteControl] RemoteControlEnabled value: false
+I1225 19:46:18.505265     159 server.go:11751] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1225 19:46:18.505287     159 server.go:10138] [RemoteControl] Resolved target URL: "" (enterprise=false)
+I1225 19:46:18.505473     159 server.go:7797] Retroactive projects migration enabled: true
+I1225 19:46:18.506101     159 projects_migration.go:571] Projects migration already started or completed, skipping
+I1225 19:46:18.510888     277 reconcile_summaries.go:127] [Summaries] reconcile checked 1 conversations, restored 0, cached 1, skipped 0, dropped 0, pruned 0, cancelled false in 0ms (resident: 0 -> 0)
+I1225 19:46:18.586069     293 plugin_policy_holder.go:622] [Plugin Policy] starting (none) -> unmanaged (none), policy 0685a361e98c4b33b9c0c09aa674a3a2dc6b47e4b9f242d519262b776f2b9069
+I1225 19:46:18.586632     223 server.go:7754] [RemoteControl] Subscription callback triggered.
+I1225 19:46:18.586679     296 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1225 19:46:18.571102     159 profiler.go:261] Continuous pprof profiling is disabled.
+I1225 19:46:18.602282     296 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:46:18.602357     296 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1225 19:46:18.602557     296 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:46:18.602575     296 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1225 19:46:18.610943     296 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+W1225 19:46:18.611136     296 lin_plugin_migration.go:120] LinPluginMigration: depot path "/google/src/files/head/depot/google3/learning/agents/jetski/lin" is not accessible, will retry on next pass: stat /google/src/files/head/depot/google3/learning/agents/jetski/lin: no such file or directory
+I1225 19:46:18.611162     296 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1225 19:46:18.611227     296 manager.go:98] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is enabled
+I1225 19:46:18.621872     296 manager.go:107] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:46:18.621973     296 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1225 19:46:18.621988     296 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1225 19:46:18.622208     296 manager.go:107] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:46:18.623816     296 manager.go:98] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is enabled
+I1225 19:46:18.624228     296 manager.go:107] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:46:18.624342     296 manager.go:98] Migration [MIGRATION_ID_SPLIT_ROBOTICS_PLUGIN] is enabled
+I1225 19:46:18.624528     296 manager.go:107] Migration [MIGRATION_ID_SPLIT_ROBOTICS_PLUGIN] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:46:18.624547     296 manager.go:98] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] is enabled
+I1225 19:46:18.645695     296 manager.go:107] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 19:46:18.645768     296 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
+I1225 19:46:18.695470     271 auth_status_telemetry.go:83] [auth-status] rpc=get_auth_status valid=true
+I1225 19:46:18.906274     223 server.go:10035] [RemoteControl] RemoteControlEnabled value: false
+I1225 19:46:18.906338     223 server.go:11751] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1225 19:46:18.906358     223 server.go:10138] [RemoteControl] Resolved target URL: "" (enterprise=false)
+I1225 19:46:40.295508    1275 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x2733b1f9be57cf1c
+I1225 19:46:41.421987    1051 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xbed75eec07364c20
+I1225 19:52:15.792065    2549 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x5b2ac071ce28e4ca
+I1225 19:52:16.376005    2567 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x125d9adc84ee83e7
+I1225 19:56:17.283534     223 server.go:7754] [RemoteControl] Subscription callback triggered.
+I1225 19:56:18.374492     223 server.go:10035] [RemoteControl] RemoteControlEnabled value: false
+I1225 19:56:18.374589     223 server.go:11751] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1225 19:56:18.374620     223 server.go:10138] [RemoteControl] Resolved target URL: "" (enterprise=false)
+I1225 19:56:19.850967     223 server.go:7754] [RemoteControl] Subscription callback triggered.
+I1225 19:56:19.960415     223 server.go:10035] [RemoteControl] RemoteControlEnabled value: false
+I1225 19:56:19.960519     223 server.go:11751] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1225 19:56:19.960536     223 server.go:10138] [RemoteControl] Resolved target URL: "" (enterprise=false)
+I1225 19:58:02.832835    3786 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x7517c384cab45ec2
+I1225 19:58:15.093616    3816 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x489d55d811baddc3
+I1225 19:58:16.473698    3853 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xfc1a4570f4a4eac9
+I1225 20:04:15.436345    4070 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xa3140a91736561d9
+I1225 20:04:15.955214    4111 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xcec87f28d4fa6c8
+I1225 20:10:15.069180    4337 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x4cca21af0b0164ea
+I1225 20:10:16.297692    4390 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x92a4c6923a455acc
+I1225 20:16:15.985371    4586 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x6da7af9b80e6dd92
+I1225 20:16:16.340090    4645 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xda472c12d0d95f29
+I1225 20:21:20.019476    4887 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x2f48c1ab8bee6914
+I1225 20:21:21.148231    4906 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x98b236719736980b
+I1225 20:23:50.850669     223 server.go:7754] [RemoteControl] Subscription callback triggered.
+I1225 20:23:51.240660     223 server.go:10035] [RemoteControl] RemoteControlEnabled value: false
+I1225 20:23:51.240780     223 server.go:11751] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1225 20:23:51.259639     223 server.go:10138] [RemoteControl] Resolved target URL: "" (enterprise=false)
+W1225 20:24:31.159084    5044 composite_token_storage.go:993] Keyring LoadStoredToken timed out after 5s, falling back to file storage
+W1225 20:24:44.461656     445 websocket_bridge.go:233] WebSocket read error: websocket: close 1005 (no status)
+W1225 20:24:51.363288    5044 storage_sync.go:865] Failed to load stored token during sync: keyring LoadStoredToken timed out after 5s
+W1225 20:26:01.651775    5044 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 20:26:02.046264    5055 aicode_fallback.go:117] AICode request for fetch_config failed (failed to make AI Code FetchConfig request: Get "https://aicode.googleapis.com/v1alpha:fetchConfig": context deadline exceeded); falling back to CCPA
+W1225 20:26:21.792747    5111 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 20:26:24.172035    5111 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 20:26:25.514897    5097 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xee98f22ed1e90dfd
+I1225 20:26:27.032848    5138 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x1964035af29c918c
+W1225 20:26:28.178982    5162 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 20:26:28.179081    5162 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 20:26:42.018794    5143 user_management.go:192] Failed to get profile picture: Get "https://lh3.googleusercontent.com/a/ACg8ocIJeBxL4he-RYfXxO2bGfv5822GuJ7aMKHcbCp172QDRJpnFrc=s96-c": context canceled
+E1225 20:26:48.816581    5120 error_parsing.go:302] Error: context deadline exceeded
+I1225 20:26:48.908945    5111 auth_status_telemetry.go:83] [auth-status] ms=24766 reason=transient rpc=get_auth_status valid=false

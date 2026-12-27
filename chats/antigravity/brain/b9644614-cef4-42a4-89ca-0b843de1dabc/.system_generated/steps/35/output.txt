@@ -1,0 +1,50 @@
+Command exited with code 0.
+
+Command output:
+/home/samu/Downloads/ProjectDelta/.aistudio
+/home/samu/Downloads/ProjectDelta/.aistudio/artifacts
+/home/samu/Downloads/ProjectDelta/.aistudio/artifacts/brain
+/home/samu/Downloads/ProjectDelta/.aistudio/artifacts/brain/6641e424-13b8-4cfe-9aa0-17908ad282a0
+/home/samu/Downloads/ProjectDelta/.aistudio/artifacts/brain/77d2eaaf-d8bf-4319-a14b-10ed9ec73fa7
+/home/samu/Downloads/ProjectDelta/.aistudio/artifacts/brain/a577ba41-a760-4571-862c-0b054bc1a293
+/home/samu/Downloads/ProjectDelta/.aistudio/artifacts/brain/c6c0dce8-4f30-4890-bc71-8805c613426f
+/home/samu/Downloads/ProjectDelta/public
+/home/samu/Downloads/ProjectDelta/public/apple-icon.png
+/home/samu/Downloads/ProjectDelta/public/assets
+/home/samu/Downloads/ProjectDelta/public/assets/aistudio
+/home/samu/Downloads/ProjectDelta/public/assets/aistudio/gemini_shell_box_removed_transparent_a6908c47.png
+/home/samu/Downloads/ProjectDelta/public/assets/aistudio/Paste_December_22__2026_-_6_57PM_8540c2f6
+/home/samu/Downloads/ProjectDelta/public/assets/aistudio/Screen_Recording_20261216_011301_Chrome_65f54d76.mp4
+/home/samu/Downloads/ProjectDelta/public/assets/aistudio/Screen_Recording_20261219_150939_Chrome_ff410f31.mp4
+/home/samu/Downloads/ProjectDelta/public/assets/aistudio/Screen_Recording_20261219_203059_Pinterest_a5e7e5a4.mp4
+/home/samu/Downloads/ProjectDelta/public/assets/aistudio/Screen_Recording_20261219_203727_Pinterest_cbd30483.mp4
+/home/samu/Downloads/ProjectDelta/public/assets/aistudio/Screen_Recording_20261222_190539_Chrome_8f5408ae.mp4
+/home/samu/Downloads/ProjectDelta/public/assets/aistudio/SmartSelect_20261102_235025_Chrome_ab4e55bd.jpg
+/home/samu/Downloads/ProjectDelta/public/favicon.svg
+/home/samu/Downloads/ProjectDelta/public/icon-192.png
+/home/samu/Downloads/ProjectDelta/public/icon-512.png
+/home/samu/Downloads/ProjectDelta/public/icon-dark-32x32.png
+/home/samu/Downloads/ProjectDelta/public/icon-light-32x32.png
+/home/samu/Downloads/ProjectDelta/public/icon-maskable-192.png
+/home/samu/Downloads/ProjectDelta/public/icon-maskable-512.png
+/home/samu/Downloads/ProjectDelta/public/icon-maskable.svg
+/home/samu/Downloads/ProjectDelta/public/icon.svg
+/home/samu/Downloads/ProjectDelta/public/logo.svg
+/home/samu/Downloads/ProjectDelta/public/manifest.webmanifest
+/home/samu/Downloads/ProjectDelta/public/robots.txt
+/home/samu/Downloads/ProjectDelta/public/sql-wasm.wasm
+/home/samu/Downloads/ProjectDelta/public/sw.js
+/home/samu/Downloads/ProjectDelta/public/version.txt
+---
+  1753 /home/samu/Downloads/ProjectDelta/src/state/store.ts
+   852 /home/samu/Downloads/ProjectDelta/src/pages/analytics.tsx
+   345 /home/samu/Downloads/ProjectDelta/src/pages/doubts.tsx
+    16 /home/samu/Downloads/ProjectDelta/src/pages/focus.tsx
+   489 /home/samu/Downloads/ProjectDelta/src/pages/home.tsx
+    60 /home/samu/Downloads/ProjectDelta/src/pages/learning.tsx
+   738 /home/samu/Downloads/ProjectDelta/src/pages/notes.tsx
+   563 /home/samu/Downloads/ProjectDelta/src/pages/playground.tsx
+   603 /home/samu/Downloads/ProjectDelta/src/pages/profile.tsx
+   583 /home/samu/Downloads/ProjectDelta/src/pages/syllabus.tsx
+   832 /home/samu/Downloads/ProjectDelta/src/pages/tests.tsx
+  6834 total

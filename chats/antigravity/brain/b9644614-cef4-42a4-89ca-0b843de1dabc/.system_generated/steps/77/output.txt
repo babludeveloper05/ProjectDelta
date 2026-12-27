@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+/home/samu/.bun/bin/bun
+which: no node in (/home/samu/.gemini/antigravity/bin:/home/samu/.config/Antigravity/bin:/home/samu/.local/bin:/home/samu/.bun/bin:/home/samu/.bun/bin:/home/samu/.local/bin:/home/samu/.opencode/bin:/home/samu/.local/bin:/home/samu/.bun/bin:/home/samu/.bun/bin:/home/samu/.local/bin:/home/samu/.cargo/bin:/home/samu/.opencode/bin:/home/samu/.local/bin:/home/samu/bin:/usr/local/bin:/usr/bin)
+which: no npm in (/home/samu/.gemini/antigravity/bin:/home/samu/.config/Antigravity/bin:/home/samu/.local/bin:/home/samu/.bun/bin:/home/samu/.bun/bin:/home/samu/.local/bin:/home/samu/.opencode/bin:/home/samu/.local/bin:/home/samu/.bun/bin:/home/samu/.bun/bin:/home/samu/.local/bin:/home/samu/.cargo/bin:/home/samu/.opencode/bin:/home/samu/.local/bin:/home/samu/bin:/usr/local/bin:/usr/bin)
+1.4.5

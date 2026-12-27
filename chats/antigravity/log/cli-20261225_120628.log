@@ -1,0 +1,679 @@
+I1225 12:06:28.892152      24 server.go:4119] Starting language server process with pid 20391
+I1225 12:06:28.893153      24 workflow_python.go:21] run_workflow Python: interpreter "", embedded true
+I1225 12:06:28.893231      24 server.go:1739] Setting GOMAXPROCS to 2
+I1225 12:06:28.917214      24 server.go:4195] Language server version: 2.43.0
+I1225 12:06:28.918271      24 server.go:1836] Language server will attempt to listen on host localhost
+I1225 12:06:28.925266      24 server.go:1863] Language server listening on fixed port at 44885 for HTTP
+I1225 12:06:29.488113      24 plugin_admin_controls.go:120] [Plugin Policy] Starting from none policy 0685a361e98c4b33b9c0c09aa674a3a2dc6b47e4b9f242d519262b776f2b9069; plugins start disabled: false (0 startup markers)
+I1225 12:06:29.544892      62 store_client.go:1363] summary store: starting background reconciliation (trigger=empty_on_open)
+I1225 12:06:29.545106      62 store_client.go:1416] summary store: reconcile func returned 0 records, skipping
+I1225 12:06:29.574107      24 auth_store.go:196] Using file-based secret storage at /home/samu/.config/antigravity/plugin-secrets.json
+I1225 12:06:29.574195      24 auth_store.go:196] Using file-based secret storage at /home/samu/.config/antigravity/plugin-secrets.json
+W1225 12:06:29.576699      24 defaults.go:699] failed to get cs path: cs path /usr/bin/cs invalid
+I1225 12:06:29.576806      24 manager.go:193] Creating trajectory store manager with proto store and SQLite store
+I1225 12:06:29.809667     124 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1225 12:06:29.810313     124 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 12:06:29.810375     124 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1225 12:06:29.810761     124 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 12:06:29.810826     124 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1225 12:06:29.811249     124 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 12:06:30.635786      24 server.go:3398] Serving UI bundle from embedded assets
+I1225 12:06:30.639189      24 server.go:6750] Wrote hub discovery file: /home/samu/.gemini/antigravity/daemon/hub_44885.json
+I1225 12:06:30.639283      24 server.go:6100] initialized server successfully in 1.746588368s
+I1225 12:06:30.913885     137 auth_status_telemetry.go:60] [auth-status] rpc=has_auth_token has_token=true
+I1225 12:06:30.914023     137 server.go:7678] Auth succeeded, refreshing features and managers
+I1225 12:06:31.811310      40 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xe8c89f7194f703bb
+I1225 12:06:33.071116      56 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x8351eb9b21ae255e
+I1225 12:06:33.192889      51 code_assist_client.go:1551] UseAICodeMendel routing switch changed: false -> true
+I1225 12:06:33.195056      51 code_assist_client.go:1666] ShadowCallAICodeFetchLicenses switch changed: false -> true
+I1225 12:06:33.195106      51 gzip.go:49] GzipRequestMinBytes changed: 0 -> 1024
+W1225 12:06:33.197588     124 lin_plugin_migration.go:120] LinPluginMigration: depot path "/google/src/files/head/depot/google3/learning/agents/jetski/lin" is not accessible, will retry on next pass: stat /google/src/files/head/depot/google3/learning/agents/jetski/lin: no such file or directory
+I1225 12:06:33.197648     124 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1225 12:06:33.197805     124 manager.go:98] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is enabled
+I1225 12:06:33.198505     137 server.go:7729] State refresh took 2284ms
+I1225 12:06:33.199053     137 server.go:7754] [RemoteControl] Subscription callback triggered.
+I1225 12:06:33.199846     124 manager.go:107] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 12:06:33.200078     124 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1225 12:06:33.200135     124 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1225 12:06:33.200500     124 manager.go:107] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 12:06:33.200673     124 manager.go:98] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is enabled
+I1225 12:06:33.203913     124 manager.go:107] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 12:06:33.204124     124 manager.go:98] Migration [MIGRATION_ID_SPLIT_ROBOTICS_PLUGIN] is enabled
+I1225 12:06:33.205582     124 manager.go:113] Migration [MIGRATION_ID_SPLIT_ROBOTICS_PLUGIN] starting
+I1225 12:06:33.210144     124 manager.go:133] Migration [MIGRATION_ID_SPLIT_ROBOTICS_PLUGIN] completed successfully in 818.687µs
+I1225 12:06:33.212387     124 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] is disabled, skipping entirely
+I1225 12:06:33.212449     124 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
+I1225 12:06:33.246677     137 server.go:10035] [RemoteControl] RemoteControlEnabled value: false
+I1225 12:06:33.246764     137 server.go:11751] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1225 12:06:33.246805     137 server.go:10138] [RemoteControl] Resolved target URL: "" (enterprise=false)
+I1225 12:06:33.247242     137 server.go:7797] Retroactive projects migration enabled: true
+I1225 12:06:33.247755     236 server.go:7754] [RemoteControl] Subscription callback triggered.
+I1225 12:06:33.251763     137 projects_migration.go:571] Projects migration already started or completed, skipping
+I1225 12:06:33.253535     274 reconcile_summaries.go:127] [Summaries] reconcile checked 0 conversations, restored 0, cached 0, skipped 0, dropped 0, pruned 0, cancelled false in 0ms (resident: 0 -> 0)
+I1225 12:06:33.265658     284 plugin_policy_holder.go:622] [Plugin Policy] starting (none) -> unmanaged (none), policy 0685a361e98c4b33b9c0c09aa674a3a2dc6b47e4b9f242d519262b776f2b9069
+I1225 12:06:33.267020     137 profiler.go:261] Continuous pprof profiling is disabled.
+I1225 12:06:33.267122     287 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1225 12:06:33.267644     287 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 12:06:33.267695     287 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1225 12:06:33.276587     287 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 12:06:33.276677     287 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1225 12:06:33.277082     287 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+W1225 12:06:33.277301     287 lin_plugin_migration.go:120] LinPluginMigration: depot path "/google/src/files/head/depot/google3/learning/agents/jetski/lin" is not accessible, will retry on next pass: stat /google/src/files/head/depot/google3/learning/agents/jetski/lin: no such file or directory
+I1225 12:06:33.277371     287 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1225 12:06:33.280184     287 manager.go:98] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is enabled
+I1225 12:06:33.280688     287 manager.go:107] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 12:06:33.280832     287 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1225 12:06:33.280874     287 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1225 12:06:33.281274     287 manager.go:107] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 12:06:33.281486     287 manager.go:98] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is enabled
+I1225 12:06:33.285610     287 manager.go:107] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 12:06:33.285860     287 manager.go:98] Migration [MIGRATION_ID_SPLIT_ROBOTICS_PLUGIN] is enabled
+I1225 12:06:33.286271     287 manager.go:107] Migration [MIGRATION_ID_SPLIT_ROBOTICS_PLUGIN] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 12:06:33.286315     287 manager.go:98] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] is enabled
+I1225 12:06:33.291142     287 manager.go:107] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 12:06:33.291394     287 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
+I1225 12:06:33.303173     236 server.go:10035] [RemoteControl] RemoteControlEnabled value: false
+I1225 12:06:33.303239     236 server.go:11751] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1225 12:06:33.303273     236 server.go:10138] [RemoteControl] Resolved target URL: "" (enterprise=false)
+I1225 12:06:33.303333     236 server.go:7754] [RemoteControl] Subscription callback triggered.
+I1225 12:06:33.502078     236 server.go:10035] [RemoteControl] RemoteControlEnabled value: false
+I1225 12:06:33.502153     236 server.go:11751] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1225 12:06:33.502187     236 server.go:10138] [RemoteControl] Resolved target URL: "" (enterprise=false)
+I1225 12:06:33.529392     285 auth_status_telemetry.go:83] [auth-status] rpc=get_auth_status valid=true
+I1225 12:12:30.962833     648 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xbc510d4354fedc1
+I1225 12:12:32.052943     691 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x50aafb65242542d9
+I1225 12:18:31.211248     885 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xc0f0619191aeb0f5
+I1225 12:18:31.571843     923 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xb3b7a02cf54811ea
+I1225 12:24:31.385258    1088 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x30de7c9d44be65d1
+I1225 12:24:32.085804    1125 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xee5da2c90e644573
+I1225 12:30:31.022241    1331 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xf59eb8a98021dd0e
+I1225 12:30:31.784535    1365 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x6d442ddcc7911744
+W1225 12:31:39.532731    1412 aicode_fallback.go:117] AICode request for fetch_config failed (failed to make AI Code FetchConfig request: Get "https://aicode.googleapis.com/v1alpha:fetchConfig": context deadline exceeded); falling back to CCPA
+W1225 12:32:19.465920     282 remote_plugin_watch.go:316] Remote plugin watch: stream ended: stream idle timeout (1m30s): context deadline exceeded
+I1225 12:36:31.629278    1571 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x6fd8bc13a0625876
+I1225 12:36:32.187986    1584 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xfe0a2d9b9903aa87
+I1225 12:41:32.731315    1793 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x6c9581164721a975
+I1225 12:41:34.266827    1842 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xf2f02036ca92a9c1
+I1225 12:47:31.161988    1985 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x9c4ce4e483edb29f
+I1225 12:47:31.828075    2038 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xbb2046a3112f9ff9
+I1225 12:53:31.048258    2234 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xa823f542af22a7b4
+I1225 12:53:31.660696    2256 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xfaa05d6054cca993
+I1225 12:59:30.883282    2456 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x34076dab88c58dd7
+I1225 12:59:32.009957    2490 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x9618290934e5ecc6
+I1225 13:05:31.130256    2672 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xfa83cefc38c6d95c
+I1225 13:05:31.847592    2721 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x8c4b2f6501a7cb2a
+I1225 13:11:31.070531    2897 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x6c27fff7a135e5e9
+I1225 13:11:31.918113    2952 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x271db9220c8c8026
+I1225 13:17:30.704763    3118 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x2af34a27db398b83
+I1225 13:17:31.917397    3153 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xd074c2ef45189431
+I1225 13:23:30.789898    3341 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xf818b2fa970cf9a5
+I1225 13:23:32.486800    3395 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x6752a7ac5095ff77
+I1225 13:29:31.097493    3586 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x3865703c0c21cc68
+I1225 13:29:32.325406    3614 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x35df7cb5f9452b0
+I1225 13:35:27.042790    3800 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x8b40537e4d38284c
+I1225 13:35:30.870302    3824 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x97c69535fd9b3762
+I1225 13:35:31.863327    3860 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x8fa41a957c6205fa
+I1225 13:36:32.969226    3920 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x9215b8fa89a47057
+I1225 13:41:30.747138    4063 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xd43c9d83620e9302
+I1225 13:42:31.821645    4095 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x6a990939ea396c26
+I1225 13:47:31.156270    4278 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xeaa585efa0effbc2
+I1225 13:48:31.837648    4342 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x43c08fecf455e4a1
+I1225 13:53:31.065554    4462 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xe4ac657f55eb889
+I1225 13:54:32.521748    4552 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x254a93fde6633972
+I1225 13:59:30.795442    4707 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xe641004369f93976
+I1225 14:00:32.722231    4758 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x14d97798d5b3a94f
+I1225 14:05:30.968066    4895 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x354eae4fa4587c07
+I1225 14:06:31.579922    4953 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x30f1c2d71cf6de5
+I1225 14:11:31.034709    5128 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x134690ed892a73a4
+I1225 14:12:33.057175    5175 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x1dc05bc5aaa6810
+W1225 14:16:52.123837    5305 composite_token_storage.go:993] Keyring LoadStoredToken timed out after 5s, falling back to file storage
+W1225 14:17:36.006476    5305 storage_sync.go:865] Failed to load stored token during sync: keyring LoadStoredToken timed out after 5s
+W1225 14:17:36.156012    5350 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:17:36.156135    5350 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 14:17:37.795245    5313 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x98c68df8e65837b
+I1225 14:17:38.606583    5338 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xaf29cf19d266ab39
+W1225 14:18:29.701005    5396 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:18:29.730069    5396 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:19:30.021783    5417 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:19:30.063722    5417 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:21:22.154838    5453 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:21:22.222799    5453 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:21:29.498281    5462 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:21:29.498409    5462 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:23:07.126363    5464 aicode_fallback.go:117] AICode request for fetch_config failed (failed to make AI Code FetchConfig request: Get "https://aicode.googleapis.com/v1alpha:fetchConfig": context deadline exceeded); falling back to CCPA
+W1225 14:24:21.037116    5436 cache.go:303] Cache(userInfo): Singleflight refresh failed: context deadline exceeded
+W1225 14:24:21.169434    5436 cache.go:308] Failed to refresh cache in background: context deadline exceeded
+W1225 14:24:22.135506    5473 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:24:22.135661    5473 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:24:22.618671    5516 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:24:22.618746    5516 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 14:24:23.477296    5492 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x816eb8b8db9cd71c
+I1225 14:24:24.460485    5483 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xcc91956dd255ab5
+W1225 14:24:29.497900    5535 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:24:29.497995    5535 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:25:30.425884    5555 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:25:30.428119    5555 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:26:30.407226    5584 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:26:30.407313    5584 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:27:30.248964    5566 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:27:30.251297    5566 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:28:29.776035    5595 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:28:29.776115    5595 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:29:30.395793    5626 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:29:30.692815    5626 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 14:29:31.620457    5602 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x2730455099a5e1f1
+I1225 14:29:33.059449    5612 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x79474760d8ca054a
+W1225 14:30:29.951377    5671 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:30:29.951467    5671 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:31:29.857149    5700 storage_sync.go:284] Skipping refreshed token save because stored token could not be verified: keyring unavailable; cannot confirm stored token absence
+W1225 14:31:30.202332    5697 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:31:30.202413    5697 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 14:31:32.100301    5717 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xfbc675d739be5a1c
+W1225 14:32:29.768445    5760 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:32:29.768541    5760 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:33:29.667634    5776 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:33:29.697017    5776 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:34:29.674099    5745 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:34:29.702868    5745 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:35:29.871904    5805 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:35:29.872029    5805 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 14:35:31.147806    5780 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x3c055304a9ac93cb
+W1225 14:36:29.682807    5791 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:36:29.711781    5791 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:37:29.675424    5832 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:37:29.675513    5832 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 14:37:31.980703    5835 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x55c22de1b9d42162
+W1225 14:38:29.875714    5881 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:38:29.876695    5881 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:39:29.723543    5898 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:39:29.723633    5898 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:40:30.101926    5912 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:40:30.111082    5912 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:41:30.629353    5926 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:41:30.631408    5926 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 14:41:31.584050    5902 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xf4c91e0569db2aae
+W1225 14:42:29.673127    5947 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:42:29.673216    5947 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:43:29.885289    5972 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:43:29.913821    5972 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 14:43:32.298865    5957 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x78887d1a1278b07a
+W1225 14:44:29.893346    5998 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:44:29.893503    5998 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:45:30.661612    6026 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:45:30.661710    6026 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:46:29.927831    6039 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:46:29.927923    6039 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:47:29.869878    6061 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:47:29.899977    6061 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 14:47:31.129012    6031 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xe9742ac4e98d374e
+W1225 14:48:29.916493    6070 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:48:29.916578    6070 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:49:29.727936    6082 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:49:29.756436    6082 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 14:49:32.270684    6086 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xdc3b93b1e217dc87
+W1225 14:50:29.911387    6112 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:50:29.913991    6112 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:51:30.496092    6140 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:51:30.496177    6140 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:52:29.672179    6153 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:52:29.672278    6153 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:53:30.396980    6181 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:53:30.426216    6181 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 14:53:31.478079    6169 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x64a705185fe873cc
+W1225 14:54:29.696801    6192 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:54:29.696892    6192 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:55:29.945418    6204 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:55:29.957360    6204 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 14:55:32.311616    6212 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xce9fa6104132147f
+W1225 14:56:29.670874    6255 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:56:29.670999    6255 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:57:31.056575    6268 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:57:31.056665    6268 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:58:29.785708    6283 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:58:29.792110    6283 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:59:29.687915    6291 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 14:59:29.695820    6291 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 14:59:31.350366    6273 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x7af2fd7cc620a7cd
+W1225 15:00:30.834475    6304 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:00:30.858743    6304 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:01:32.261992    6318 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:01:32.342355    6318 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 15:01:34.386474    6338 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x3252f65e4dfd4506
+W1225 15:02:29.715568    6378 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:02:29.724177    6378 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:03:31.864117    6404 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:03:32.102812    6404 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:04:30.109332    6396 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:04:30.134341    6396 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:05:31.113968    6423 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:05:31.121509    6423 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 15:05:32.280422    6400 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x3a991f658231575c
+W1225 15:06:29.816945    6432 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:06:29.831531    6432 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:07:31.628423    6468 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:07:31.657812    6468 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 15:07:34.044834    6471 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x43c438a3502fe280
+W1225 15:08:29.829484    6492 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:08:29.829582    6492 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:09:29.923889    6516 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:09:29.924225    6516 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:10:29.732584    6537 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:10:29.761447    6537 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:11:29.796550    6552 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:11:29.796675    6552 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 15:11:30.784933    6540 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x25a3cfe5f19c7274
+W1225 15:12:29.878452    6562 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:12:29.878530    6562 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:13:30.935930    6573 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:13:30.944662    6573 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 15:13:33.358734    6577 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xbda4ad8518ed439c
+W1225 15:14:29.895861    6625 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:14:29.897305    6625 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:15:29.909740    6648 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:15:29.910006    6648 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:16:29.666195    6657 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:16:29.666352    6657 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:17:29.666090    6672 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:17:29.668069    6672 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 15:17:31.236611    6661 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x82370e046d43c22f
+W1225 15:18:29.672725    6641 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:18:29.672810    6641 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:19:32.501482    6677 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:19:32.773766    6677 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 15:19:34.527813    6701 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x9408956001afdf05
+W1225 15:20:29.838106    6742 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:20:29.873074    6742 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:21:29.686267    6756 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:21:29.686353    6756 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:22:29.952938    6772 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:22:29.953042    6772 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:23:29.826288    6789 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:23:29.856084    6789 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 15:23:30.706372    6775 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x46759f8dbe43b407
+W1225 15:24:29.795450    6798 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:24:29.806286    6798 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:25:29.867348    6826 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:25:29.896276    6826 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 15:25:32.215381    6811 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x8d36d4e2f3721f48
+W1225 15:26:29.909403    6874 storage_sync.go:284] Skipping refreshed token save because stored token could not be verified: keyring unavailable; cannot confirm stored token absence
+W1225 15:26:30.365734    6884 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:26:30.365816    6884 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 15:26:32.465878    6888 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x6690b1ff1aab5e7c
+W1225 15:27:29.834393    6904 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:27:29.834493    6904 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:28:29.734423    6918 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:28:29.735334    6918 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:29:31.088359    6943 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:29:31.116583    6943 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 15:29:31.947943    6921 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xf99e9e5d61b327c8
+W1225 15:30:29.739707    6952 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:30:29.742779    6952 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:31:29.746146    6965 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:31:29.747100    6965 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:32:30.613468    6974 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:32:30.661221    6974 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 15:32:32.779059    6977 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x49546bb6960d4975
+W1225 15:33:30.515262    7024 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:33:30.566811    7024 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:34:29.864460    7045 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:34:29.865834    7045 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:35:30.257038    7065 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:35:30.273141    7065 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 15:35:31.466910    7035 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x9c170811d1dd7eea
+W1225 15:36:29.748956    7082 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:36:29.777714    7082 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:37:29.827329    7096 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:37:29.827876    7096 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:38:29.833074    7108 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:38:29.833384    7108 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 15:38:32.133358    7101 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xd96d5e05e25ddca6
+W1225 15:39:31.719412    7159 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:39:31.825675    7159 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:40:29.740565    7173 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:40:29.768852    7173 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:41:29.999902    7182 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:41:30.185715    7182 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 15:41:32.043063    7176 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x5f6cc76fce24a1a3
+W1225 15:42:30.371252    7194 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:42:30.422265    7194 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:43:32.752980    7213 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:43:32.827329    7213 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:44:30.799178    7220 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:44:30.838561    7220 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 15:44:33.272101    7234 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x65938cb96b1c8cfb
+W1225 15:45:31.346672    7277 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:45:31.526279    7277 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:46:31.055322    7291 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:46:31.147658    7291 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:47:30.628826    7316 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:47:30.669883    7316 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 15:47:31.655902    7303 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x1fff06877c747115
+W1225 15:48:33.234106    7324 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:48:33.443054    7324 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:49:41.823087    7338 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:49:42.365519    7338 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 15:49:44.980406    7347 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xe17fc0dcebacd57b
+W1225 15:50:30.837772    7393 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:50:30.927425    7393 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:51:30.093117    7406 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:51:30.103107    7406 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:52:30.928618    7413 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:52:30.942150    7413 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:53:30.689770    7421 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:53:30.851488    7421 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 15:53:31.595684    7428 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x4ed736226c46cba7
+W1225 15:54:30.442533    7443 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:54:30.469733    7443 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 15:55:21.616830    7449 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x11edc8f4d5b90cc7
+W1225 15:55:30.416350    7471 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:55:30.589224    7471 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 15:55:32.364448    7491 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xf7485fccd3121a0a
+W1225 15:56:30.713429    7522 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:56:30.742905    7522 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:57:29.720519    7548 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:57:29.749519    7548 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:58:29.774527    7556 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:58:29.774998    7556 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:59:29.734325    7566 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 15:59:29.734970    7566 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 15:59:31.328816    7530 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x3fd9fd2ea03c0c86
+W1225 16:00:30.065352    7588 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:00:30.066102    7588 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:01:29.744975    7580 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:01:29.775400    7580 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 16:01:32.040572    7583 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x5ff73d3aad78aa2
+W1225 16:02:31.114723    7636 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:02:31.314677    7636 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:03:33.349320    7646 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:03:33.624554    7646 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:04:30.539969    7665 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:04:30.567178    7665 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:05:30.757707    7687 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:05:30.814733    7687 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 16:05:32.143340    7668 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xf933c432f837a5
+W1225 16:06:30.458032    7716 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:06:30.554927    7716 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:07:31.003464    7725 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:07:31.050659    7725 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 16:07:33.408462    7708 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x6bac78f4574f73c1
+W1225 16:08:32.053912    7764 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:08:32.127318    7764 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:09:30.212315    7792 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:09:30.239182    7792 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:10:30.662992    7800 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:10:30.666226    7800 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:11:29.676756    7808 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:11:29.677960    7808 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 16:11:31.209330    7772 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xfa432c9a51c8343b
+W1225 16:12:29.852268    7821 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:12:29.852565    7821 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:13:29.772046    7847 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:13:29.774894    7847 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 16:13:32.276592    7828 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xb1e5c13e12485a24
+W1225 16:14:29.806036    7881 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:14:29.806307    7881 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:15:29.783161    7900 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:15:29.811819    7900 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:16:30.562875    7911 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:16:30.602654    7911 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:17:29.745768    7936 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:17:29.745857    7936 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 16:17:30.568296    7926 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xa6bb0c293b613bd
+W1225 16:18:30.289093    7961 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:18:30.305279    7961 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:19:29.827625    7971 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:19:29.828599    7971 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 16:19:32.288974    7944 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x6da669f9c9ea11ac
+W1225 16:20:30.631127    8000 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:20:30.655477    8000 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:21:39.808886    8012 aicode_fallback.go:117] AICode request for fetch_config failed (failed to make AI Code FetchConfig request: Get "https://aicode.googleapis.com/v1alpha:fetchConfig": Post "https://oauth2.googleapis.com/token": context deadline exceeded); falling back to CCPA
+E1225 16:21:40.150905      51 errorreport.go:271] Failed to poll ListExperiments: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:listExperiments": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+I1225 16:21:40.246378    8037 server.go:8906] [RemoteControl] Mendel flags or policy changed (remote-control-setting-enabled=true, remote-control-enterprise-enabled=false, remote-control-proxy-server-url="jetski-webchannel.googleapis.com:443", enable-desktop-remote-control-federation=true, remote-control-webrtc-mesh=true, enable-remote-control-cache=false, admin_disabled=false, admin_unknown=false, mendel_stale=true, mendel_unknown=true), re-evaluating the connection
+W1225 16:21:40.246603    8037 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:21:40.247133    8039 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:21:40.247177    8039 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 16:21:40.301084    8037 server.go:10035] [RemoteControl] RemoteControlEnabled value: false
+I1225 16:21:40.301219    8037 server.go:11751] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1225 16:21:40.301273    8037 server.go:10138] [RemoteControl] Resolved target URL: "" (enterprise=false)
+E1225 16:21:45.615219      30 server.go:12051] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1225 16:21:45.847250      30 client.go:155] Post "https://play.googleapis.com/log": clearcut auth token temporarily unavailable
+E1225 16:21:55.867279      30 server.go:12051] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1225 16:21:55.867471      30 client.go:155] Post "https://play.googleapis.com/log": clearcut auth token temporarily unavailable
+E1225 16:22:05.994102      30 server.go:12051] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1225 16:22:06.023193      30 client.go:155] Post "https://play.googleapis.com/log": clearcut auth token temporarily unavailable
+E1225 16:22:16.115585      30 server.go:12051] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1225 16:22:21.609204      30 client.go:155] Post "https://play.googleapis.com/log": dial tcp 172.217.118.4:443: connect: no route to host
+E1225 16:22:31.994361      30 server.go:12051] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W1225 16:22:32.208626    8069 aicode_fallback.go:117] AICode request for fetch_config failed (failed to make AI Code FetchConfig request: Get "https://aicode.googleapis.com/v1alpha:fetchConfig": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host); falling back to CCPA
+E1225 16:22:37.127000      30 client.go:155] Post "https://play.googleapis.com/log": dial tcp 172.217.118.4:443: connect: no route to host
+E1225 16:22:37.862986      51 errorreport.go:271] Failed to poll ListExperiments: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:listExperiments": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W1225 16:22:38.036546    8082 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:22:38.081842    8082 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+E1225 16:22:47.364849      30 server.go:12051] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W1225 16:22:50.423649     282 remote_plugin_watch.go:316] Remote plugin watch: stream ended: stream idle timeout (1m30s): context deadline exceeded
+E1225 16:22:52.645901      30 client.go:155] Post "https://play.googleapis.com/log": dial tcp 172.217.118.4:443: connect: no route to host
+E1225 16:22:58.866689      30 server.go:12051] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W1225 16:22:58.933255     282 remote_plugin_watch.go:316] Remote plugin watch: stream ended: request failed: Post "https://aicode.googleapis.com/v1alpha/remote:watchTopics?alt=sse": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W1225 16:23:03.858567     282 storage_sync.go:284] Skipping refreshed token save because stored token could not be verified: keyring unavailable; cannot confirm stored token absence
+I1225 16:23:30.622204    8134 server.go:8906] [RemoteControl] Mendel flags or policy changed (remote-control-setting-enabled=true, remote-control-enterprise-enabled=false, remote-control-proxy-server-url="jetski-webchannel.googleapis.com:443", enable-desktop-remote-control-federation=true, remote-control-webrtc-mesh=true, enable-remote-control-cache=false, admin_disabled=false, admin_unknown=false, mendel_stale=false, mendel_unknown=false), re-evaluating the connection
+W1225 16:23:30.626564    8136 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:23:30.628195    8136 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:23:30.631022    8134 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 16:23:30.666603    8134 server.go:10035] [RemoteControl] RemoteControlEnabled value: false
+I1225 16:23:30.666750    8134 server.go:11751] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1225 16:23:30.743998    8134 server.go:10138] [RemoteControl] Resolved target URL: "" (enterprise=false)
+I1225 16:23:31.080739    8122 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xead2bae593e70f74
+I1225 16:23:33.204969    8109 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xf362345a8d2a0dc3
+W1225 16:24:29.797168    8181 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:24:29.799502    8181 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:25:30.760839    8200 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:25:30.832179    8200 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:26:30.850633    8213 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:26:30.978457    8213 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:27:29.688109    8222 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:27:29.716752    8222 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:28:29.948968    8227 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:28:29.950567    8227 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:29:29.726632    8241 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:29:29.729097    8241 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 16:29:31.025862    8231 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x94c140148ee630f2
+I1225 16:29:32.152730    8247 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x51f4bb203e1e70b7
+W1225 16:30:29.945634    8288 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:30:30.327558    8288 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:31:31.367522    8330 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:31:31.930219    8330 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:32:31.298406    8338 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:32:31.541744    8338 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:33:30.306037    8348 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:33:30.340088    8348 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:34:29.845046    8356 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:34:29.867552    8356 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:35:30.669407    8388 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:35:30.756049    8388 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 16:35:31.639541    8370 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x539f1179b343a08b
+I1225 16:35:32.632102    8362 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x8db583bd27cddb77
+W1225 16:36:29.742647    8429 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:36:29.742736    8429 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:37:29.691064    8456 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:37:29.691164    8456 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:38:29.746700    8464 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:38:29.746784    8464 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:39:30.159613    8485 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:39:30.192176    8485 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:40:29.746654    8493 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:40:29.749062    8493 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 16:41:20.825872    8498 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xb4d6658b3442939f
+W1225 16:41:29.713423    8531 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:41:29.713511    8531 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 16:41:30.503105    8515 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x94694d637e4c054a
+I1225 16:41:31.850538    8518 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xcf16283bb55882c4
+W1225 16:42:29.813028    8554 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:42:29.813123    8554 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:43:31.720182    8576 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:43:31.720279    8576 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:44:30.202412    8597 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:44:30.213501    8597 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:45:29.793622    8606 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:45:29.793719    8606 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:46:29.721263    8615 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:46:29.722160    8615 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:47:30.155376    8624 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:47:30.160697    8624 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 16:47:32.116761    8583 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xa839d022afb24e62
+I1225 16:47:33.289214    8629 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xe09c5043e37944e4
+W1225 16:48:29.793052    8676 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:48:29.794035    8676 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:49:29.831567    8700 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:49:29.831735    8700 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:50:29.817910    8710 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:50:29.819412    8710 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:51:29.683924    8688 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:51:29.714860    8688 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:52:29.692044    8745 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:52:29.720769    8745 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:53:30.098051    8756 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:53:30.098911    8756 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 16:53:31.765414    8732 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xef68ed6432985926
+I1225 16:53:32.265330    8760 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x78293e2392f64cf3
+W1225 16:54:30.069709    8811 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:54:30.072957    8811 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:55:29.760872    8837 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:55:29.769806    8837 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:56:29.671607    8855 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:56:29.673355    8855 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:57:29.819914    8863 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:57:29.820016    8863 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:58:29.706183    8872 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:58:29.722901    8872 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:59:30.026800    8901 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 16:59:30.033982    8901 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 16:59:30.485160    8842 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xff6cc1fe3573bb4c
+I1225 16:59:31.750215    8887 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x14f656de563385f2
+W1225 17:00:29.676707    8937 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:00:29.676814    8937 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:01:29.767735    8966 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:01:29.767816    8966 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:02:29.738343    8975 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:02:29.738437    8975 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:03:29.705939    8988 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:03:29.707395    8988 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:04:30.502383    9002 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:04:30.636059    9002 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:05:29.926150    9016 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:05:29.926242    9016 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 17:05:32.259857    9005 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x10b8d18d468a8b96
+I1225 17:05:33.613778    9030 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x2e30b5d3f331e76c
+W1225 17:06:29.810088    9091 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:06:29.813777    9091 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:07:29.731894    9105 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:07:29.763381    9105 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:08:29.747295    9114 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:08:29.777096    9114 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:09:30.138434    9144 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:09:30.140881    9144 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:10:29.723397    9154 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:10:29.723509    9154 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:11:29.745519    9170 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:11:29.745615    9170 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 17:11:31.217868    9157 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xf05d62597057f29c
+I1225 17:11:32.343253    9174 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x5e78f7e050b521ef
+W1225 17:12:29.761397    9222 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:12:29.792621    9222 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:13:29.697097    9235 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:13:29.724675    9235 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:14:29.798888    9249 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:14:29.799926    9249 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:15:29.949286    9265 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:15:29.949386    9265 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:16:29.731609    9276 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:16:29.731699    9276 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:17:29.843437    9307 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:17:29.846890    9307 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 17:17:30.945809    9280 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x84cf8b4ca76cc341
+I1225 17:17:32.292915    9291 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xeb497e5173e02b28
+W1225 17:18:31.072676    9354 storage_sync.go:284] Skipping refreshed token save because stored token could not be verified: keyring unavailable; cannot confirm stored token absence
+W1225 17:18:31.491746    9362 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:18:31.493577    9362 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 17:18:33.614277    9366 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x8dbf93fc3a4647ca
+W1225 17:19:30.986702    9388 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:19:31.042750    9388 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:20:31.019737    9401 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:20:31.224402    9401 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:21:30.892058    9415 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:21:30.981149    9415 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:22:29.813997    9430 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:22:29.814361    9430 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:23:29.744633    9445 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:23:29.744747    9445 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 17:23:31.317570    9419 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xb8da561ce5f50bf3
+W1225 17:24:30.364737    9465 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:24:30.375463    9465 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 17:24:32.982011    9451 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x6620324bc8c6362d
+W1225 17:25:29.683283    9513 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:25:29.683375    9513 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:26:29.735601    9525 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:26:29.738553    9525 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:27:29.778610    9543 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:27:29.780455    9543 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:28:29.787090    9534 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:28:29.787190    9534 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:29:30.032020    9567 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:29:30.061147    9567 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 17:29:30.435245    9537 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x168f0cb4f97378f2
+W1225 17:30:29.744059    9577 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:30:29.744210    9577 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 17:30:31.859175    9587 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x74249795da96a6c
+W1225 17:31:29.753393    9621 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:31:29.782264    9621 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:32:29.795008    9632 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:32:29.795095    9632 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:33:29.722089    9645 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:33:29.753457    9645 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:34:29.814564    9669 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:34:29.816365    9669 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:35:29.757056    9658 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:35:29.757156    9658 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 17:35:30.944885    9673 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x19a3643b036fe139
+I1225 17:36:24.435324    9684 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x883e6ded329fa88c
+W1225 17:36:29.705805    9719 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:36:29.705894    9719 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 17:36:31.426176    9723 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xee32979ab6690815
+W1225 17:37:29.722635    9741 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:37:29.722722    9741 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:38:29.731753    9770 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:38:29.761722    9770 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:39:29.937228    9782 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:39:29.941527    9782 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:40:29.703745    9796 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:40:29.733557    9796 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:41:29.729214    9804 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:41:29.729305    9804 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 17:41:31.026227    9787 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x3bd220d0f58990e0
+W1225 17:42:29.929631    9830 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:42:29.930729    9830 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 17:42:32.056091    9832 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x9cccb7eb1ab0062
+W1225 17:43:29.711663    9866 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:43:29.711750    9866 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:44:29.728435    9875 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:44:29.728686    9875 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:45:29.710844    9885 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:45:29.710947    9885 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:46:29.712266    9897 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:46:29.712379    9897 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:47:29.708672    9920 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:47:29.708759    9920 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 17:47:30.720562    9909 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x1e028436ed743e
+W1225 17:48:29.722735    9946 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:48:29.722825    9946 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 17:48:31.319874    9927 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x1201432ea4fee1f5
+W1225 17:49:30.074363    9969 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:49:30.079878    9969 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:50:29.705205   10001 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:50:29.705303   10001 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:51:29.756224   10010 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+W1225 17:51:29.757532   10010 storage_sync.go:865] Failed to load stored token during sync: keyring unavailable; cannot confirm stored token absence
+I1225 17:52:23.997177     162 server.go:6872] Got signal terminated, shutting down
+I1225 17:52:24.017912   10013 server.go:6959] Language server shutting down
+I1225 17:52:24.067115   10013 server.go:6528] Deleted discovery file: /home/samu/.gemini/antigravity/daemon/hub_44885.json
+I1225 17:52:24.341937   10013 server.go:7036] Waiting for migrations to complete to prevent partial migration state...
+E1225 17:52:25.122765     103 file_watcher.go:194] skipping empty or temp file: 

@@ -1,0 +1,1 @@
+Made 1 replacement in /home/samu/Downloads/ProjectDelta/src/components/widgets/WidgetKpiRow.tsx starting at line 57 (+1/-1 lines).

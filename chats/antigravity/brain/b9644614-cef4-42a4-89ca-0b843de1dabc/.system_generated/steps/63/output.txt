@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+/home/samu/Downloads/ProjectDelta/src/app/Layout.tsx
+/home/samu/Downloads/ProjectDelta/src/components/widgets/WidgetNextClass.tsx
+---
+No next/ imports found
+---

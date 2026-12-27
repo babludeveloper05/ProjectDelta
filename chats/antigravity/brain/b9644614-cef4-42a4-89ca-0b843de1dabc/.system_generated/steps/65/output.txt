@@ -1,0 +1,36 @@
+Command exited with code 0.
+
+Command output:
+/home/samu/Downloads/ProjectDelta/public/sw.js
+/home/samu/Downloads/ProjectDelta/src/features/media-player/media01.js
+---
+/home/samu/Downloads/ProjectDelta/src/components/dashboard/ExperienceHub.tsx:85:                {levelInfo().nextRankTitle}
+/home/samu/Downloads/ProjectDelta/src/components/dashboard/ExperienceHub.tsx:87:                  Lv. {levelInfo().nextRankLevel}
+/home/samu/Downloads/ProjectDelta/src/components/dashboard/QuestHub.tsx:321:                  <Show when={levelInfo().nextRankTitle}>
+/home/samu/Downloads/ProjectDelta/src/components/dashboard/QuestHub.tsx:428:                  {xpLadder().nextMilestone.toLocaleString()}
+/home/samu/Downloads/ProjectDelta/src/components/dashboard/QuestHub.tsx:683:                  Next target: <span class="font-heading font-semibold">{xpLadder().nextMilestone.toLocaleString()} XP</span>
+/home/samu/Downloads/ProjectDelta/src/components/dashboard/QuestHub.tsx:697:                <span>Next rank: {levelInfo().nextRankTitle} (Lv.{levelInfo().nextRankLevel})</span>
+/home/samu/Downloads/ProjectDelta/src/components/dashboard/SkillTree.tsx:247:    const targetVideo = videoId ?? selectedNode()?.nextVideoId
+/home/samu/Downloads/ProjectDelta/src/components/dashboard/SkillTree.tsx:836:                        onClick={() => void openInLearning(node.nextVideoId)}
+/home/samu/Downloads/ProjectDelta/src/components/experience-section.tsx:78:                  Next: {levelInfo().nextRankTitle} (Lv. {levelInfo().nextRankLevel})
+/home/samu/Downloads/ProjectDelta/src/components/experience-section.tsx:105:              {ladder().xpToNext.toLocaleString()} to {ladder().nextMilestone.toLocaleString()}
+/home/samu/Downloads/ProjectDelta/src/components/experience-section.tsx:113:              <span>{ladder().nextMilestone.toLocaleString()} XP</span>
+/home/samu/Downloads/ProjectDelta/src/components/experience-section.tsx:135:                  const isNext = () => ladder().nextMilestone === rung
+/home/samu/Downloads/ProjectDelta/src/components/widgets/WidgetNextClass.tsx:14:                list().length ? list()[((app.nextClassIdx % list().length) + list().length) % list().length] : undefined
+/home/samu/Downloads/ProjectDelta/src/domain/game-progression.test.ts:20:  assert.equal(lvl1.nextRankTitle, 'Apprentice')
+/home/samu/Downloads/ProjectDelta/src/domain/game-progression.test.ts:39:  assert.ok(ascendant.nextRankTitle.startsWith('Ascendant'))
+/home/samu/Downloads/ProjectDelta/src/domain/game-progression.test.ts:49:  assert.equal(low.nextMilestone, 3000)
+/home/samu/Downloads/ProjectDelta/src/domain/game-progression.test.ts:55:  assert.equal(veryHigh.nextMilestone, 55000)
+/home/samu/Downloads/ProjectDelta/src/domain/game-progression.test.ts:123:  assert.equal(tree[0]!.nextChapterTitle, 'Dynamics')
+/home/samu/Downloads/ProjectDelta/src/domain/game-progression.test.ts:124:  assert.equal(tree[0]!.nextVideoId, 'v-2')
+/home/samu/Downloads/ProjectDelta/src/domain/game-progression.ts:229:    nextRankTitle: rank.next,
+/home/samu/Downloads/ProjectDelta/src/domain/game-progression.ts:230:    nextRankLevel: rank.nextMinLevel,
+/home/samu/Downloads/ProjectDelta/src/domain/game-progression.ts:482:  if (topSkill && topSkill.nextVideoTitle) {
+/home/samu/Downloads/ProjectDelta/src/domain/game-progression.ts:484:      title: `Continue ${topSkill.name}: ${topSkill.nextVideoTitle}`,
+/home/samu/Downloads/ProjectDelta/src/domain/game-progression.ts:485:      subtitle: `${topSkill.nextChapterTitle} · ${topSkill.completionPct}% skill mastery`,
+/home/samu/Downloads/ProjectDelta/src/domain/game-progression.ts:488:      videoId: topSkill.nextVideoId,
+/home/samu/Downloads/ProjectDelta/src/domain/game-progression.ts:663:      nextVideoId: item.nextVideoId,
+/home/samu/Downloads/ProjectDelta/src/pages/profile.tsx:169:        const nextRung = createMemo(() => ladder().nextMilestone)
+/home/samu/Downloads/ProjectDelta/src/pages/profile.tsx:579:                                                                        <span>Next: {levelInfo().nextRankTitle} (Lv. {levelInfo().nextRankLevel})</span>
+/home/samu/Downloads/ProjectDelta/src/state/store.ts:1564:      cycleNextClass: (dir) => set((s) => ({ nextClassIdx: s.nextClassIdx + dir })),
+/home/samu/Downloads/ProjectDelta/src/state/store.ts:1721:        nextClassIdx: s.nextClassIdx,

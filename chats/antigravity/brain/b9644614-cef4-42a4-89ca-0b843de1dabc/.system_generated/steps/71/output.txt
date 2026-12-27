@@ -1,0 +1,22 @@
+Command exited with code 0.
+
+Command output:
+total 744
+drwxrwxr-x. 1 samu samu    444 Dec 25 20:06 .
+drwxr-xr-x. 1 samu samu    238 Dec 25 19:31 ..
+-rw-rw-r--. 1 samu samu   2626 Dec 25 14:00 apple-icon.png
+-rw-rw-r--. 1 samu samu    293 Dec 25 14:00 favicon.svg
+-rw-rw-r--. 1 samu samu   2211 Dec 25 14:00 icon-192.png
+-rw-rw-r--. 1 samu samu   7670 Dec 25 14:00 icon-512.png
+-rw-rw-r--. 1 samu samu    585 Dec 25 14:00 icon-dark-32x32.png
+-rw-rw-r--. 1 samu samu    566 Dec 25 14:00 icon-light-32x32.png
+-rw-rw-r--. 1 samu samu   1699 Dec 25 14:00 icon-maskable-192.png
+-rw-rw-r--. 1 samu samu   6313 Dec 25 14:00 icon-maskable-512.png
+-rw-rw-r--. 1 samu samu    454 Dec 25 14:00 icon-maskable.svg
+-rw-rw-r--. 1 samu samu   1304 Dec 25 14:00 icon.svg
+-rw-rw-r--. 1 samu samu   1065 Dec 25 14:00 logo.svg
+-rw-rw-r--. 1 samu samu   1079 Dec 25 14:00 manifest.webmanifest
+-rw-rw-r--. 1 samu samu    160 Dec 25 14:00 robots.txt
+-rw-rw-r--. 1 samu samu 688280 Dec 25 14:00 sql-wasm.wasm
+-rw-rw-r--. 1 samu samu   3558 Dec 25 14:00 sw.js
+-rw-rw-r--. 1 samu samu      6 Dec 25 14:00 version.txt

@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+/usr/bin/magick
+/usr/bin/convert
+/usr/bin/python3
+/usr/bin/ffmpeg

@@ -1,0 +1,2 @@
+#!/bin/sh
+exec "/home/samu/Downloads/AG/resources/bin/language_server" agentapi "$@"

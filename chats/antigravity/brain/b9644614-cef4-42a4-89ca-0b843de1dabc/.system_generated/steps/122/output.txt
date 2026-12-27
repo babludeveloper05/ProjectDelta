@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+  🔍 Resolving [1/1]   🔍 modern-web-guidance [3/2]   🔒 Saving lockfile... Output (62.9 KB, 841 lines) saved to /tmp/mwg-guide-13310-1798210835746.md to prevent CLI stdout truncation.
+Read /tmp/mwg-guide-13310-1798210835746.md in full using your file-reading tool (841 lines total)—do not use cat or head.

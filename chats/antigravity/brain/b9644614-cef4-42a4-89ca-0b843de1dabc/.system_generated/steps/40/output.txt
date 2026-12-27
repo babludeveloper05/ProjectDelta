@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+19M	/home/samu/Downloads/ProjectDelta/public/assets/aistudio
+676K	/home/samu/Downloads/ProjectDelta/public/sql-wasm.wasm
+68K	/home/samu/Downloads/ProjectDelta/public
+2.8M	/home/samu/Downloads/ProjectDelta/src
+---
+No @google/genai or express imports in src/

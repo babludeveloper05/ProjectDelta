@@ -1,0 +1,100 @@
+I1225 13:54:04.303174      10 server.go:4119] Starting language server process with pid 53404
+I1225 13:54:04.303808      10 workflow_python.go:21] run_workflow Python: interpreter "", embedded true
+I1225 13:54:04.303852      10 server.go:1739] Setting GOMAXPROCS to 2
+I1225 13:54:04.326119      10 server.go:4195] Language server version: 2.43.0
+I1225 13:54:04.326190      10 server.go:1836] Language server will attempt to listen on host localhost
+I1225 13:54:04.330169      10 server.go:1863] Language server listening on fixed port at 38033 for HTTP
+I1225 13:54:04.673858      10 plugin_admin_controls.go:120] [Plugin Policy] Starting from none policy 0685a361e98c4b33b9c0c09aa674a3a2dc6b47e4b9f242d519262b776f2b9069; plugins start disabled: false (0 startup markers)
+I1225 13:54:04.765695      68 store_client.go:1363] summary store: starting background reconciliation (trigger=empty_on_open)
+I1225 13:54:04.765784      68 store_client.go:1416] summary store: reconcile func returned 0 records, skipping
+I1225 13:54:04.781098      10 auth_store.go:196] Using file-based secret storage at /home/samu/.config/antigravity/plugin-secrets.json
+I1225 13:54:04.781154      10 auth_store.go:196] Using file-based secret storage at /home/samu/.config/antigravity/plugin-secrets.json
+W1225 13:54:04.781925      10 defaults.go:699] failed to get cs path: cs path /usr/bin/cs invalid
+I1225 13:54:04.781994      10 manager.go:193] Creating trajectory store manager with proto store and SQLite store
+I1225 13:54:04.811397     118 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1225 13:54:04.811739     118 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 13:54:04.811767     118 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1225 13:54:04.811916     118 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 13:54:04.811934     118 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1225 13:54:04.812247     118 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 13:54:05.598382      10 server.go:3398] Serving UI bundle from embedded assets
+I1225 13:54:05.603804      10 server.go:6750] Wrote hub discovery file: /home/samu/.gemini/antigravity/daemon/hub_38033.json
+I1225 13:54:05.603871      10 server.go:6100] initialized server successfully in 1.300344474s
+I1225 13:54:05.623989     134 auth_status_telemetry.go:60] [auth-status] rpc=has_auth_token has_token=true
+I1225 13:54:05.624071     134 server.go:7678] Auth succeeded, refreshing features and managers
+I1225 13:54:07.027280      41 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x8e3539d6f7a7898f
+I1225 13:54:08.550520      49 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x1c9488434c84d5ff
+I1225 13:54:08.739784      50 code_assist_client.go:1551] UseAICodeMendel routing switch changed: false -> true
+I1225 13:54:08.739871      50 code_assist_client.go:1666] ShadowCallAICodeFetchLicenses switch changed: false -> true
+I1225 13:54:08.739897      50 gzip.go:49] GzipRequestMinBytes changed: 0 -> 1024
+W1225 13:54:08.741366     118 lin_plugin_migration.go:120] LinPluginMigration: depot path "/google/src/files/head/depot/google3/learning/agents/jetski/lin" is not accessible, will retry on next pass: stat /google/src/files/head/depot/google3/learning/agents/jetski/lin: no such file or directory
+I1225 13:54:08.741402     118 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1225 13:54:08.741488     118 manager.go:98] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is enabled
+I1225 13:54:08.741816     118 manager.go:107] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 13:54:08.741898     118 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1225 13:54:08.741935     118 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1225 13:54:08.742152     118 manager.go:107] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 13:54:08.742292     118 manager.go:98] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is enabled
+I1225 13:54:08.742501     118 manager.go:107] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 13:54:08.742593     118 manager.go:98] Migration [MIGRATION_ID_SPLIT_ROBOTICS_PLUGIN] is enabled
+I1225 13:54:08.747718     118 manager.go:107] Migration [MIGRATION_ID_SPLIT_ROBOTICS_PLUGIN] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 13:54:08.747782     118 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] is disabled, skipping entirely
+I1225 13:54:08.747795     118 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
+I1225 13:54:08.801650     134 server.go:7729] State refresh took 3177ms
+I1225 13:54:08.803703     134 server.go:7754] [RemoteControl] Subscription callback triggered.
+I1225 13:54:08.877752     134 server.go:10035] [RemoteControl] RemoteControlEnabled value: false
+I1225 13:54:08.877817     134 server.go:11751] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1225 13:54:08.877833     134 server.go:10138] [RemoteControl] Resolved target URL: "" (enterprise=false)
+I1225 13:54:08.878025     134 server.go:7797] Retroactive projects migration enabled: true
+I1225 13:54:08.878590     134 projects_migration.go:571] Projects migration already started or completed, skipping
+I1225 13:54:08.879592     262 reconcile_summaries.go:127] [Summaries] reconcile checked 0 conversations, restored 0, cached 0, skipped 0, dropped 0, pruned 0, cancelled false in 0ms (resident: 0 -> 0)
+I1225 13:54:08.911425     134 profiler.go:261] Continuous pprof profiling is disabled.
+I1225 13:54:08.911495     282 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1225 13:54:08.913239     282 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 13:54:08.913269     282 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1225 13:54:08.913414     282 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 13:54:08.913435     282 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1225 13:54:08.913573     282 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 13:54:08.914445     279 plugin_policy_holder.go:622] [Plugin Policy] starting (none) -> unmanaged (none), policy 0685a361e98c4b33b9c0c09aa674a3a2dc6b47e4b9f242d519262b776f2b9069
+I1225 13:54:08.914814     224 server.go:7754] [RemoteControl] Subscription callback triggered.
+W1225 13:54:08.915064     282 lin_plugin_migration.go:120] LinPluginMigration: depot path "/google/src/files/head/depot/google3/learning/agents/jetski/lin" is not accessible, will retry on next pass: stat /google/src/files/head/depot/google3/learning/agents/jetski/lin: no such file or directory
+I1225 13:54:08.915089     282 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1225 13:54:08.915363     282 manager.go:98] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is enabled
+I1225 13:54:08.915675     282 manager.go:107] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 13:54:08.915720     282 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1225 13:54:08.915748     282 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1225 13:54:08.916446     282 manager.go:107] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 13:54:08.916658     282 manager.go:98] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is enabled
+I1225 13:54:08.918269     282 manager.go:107] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 13:54:08.918885     282 manager.go:98] Migration [MIGRATION_ID_SPLIT_ROBOTICS_PLUGIN] is enabled
+I1225 13:54:08.919856     282 manager.go:107] Migration [MIGRATION_ID_SPLIT_ROBOTICS_PLUGIN] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 13:54:08.919875     282 manager.go:98] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] is enabled
+I1225 13:54:08.920043     282 manager.go:107] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1225 13:54:08.920061     282 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
+I1225 13:54:09.017318     257 auth_status_telemetry.go:83] [auth-status] rpc=get_auth_status valid=true
+I1225 13:54:09.466463     224 server.go:10035] [RemoteControl] RemoteControlEnabled value: false
+I1225 13:54:09.466517     224 server.go:11751] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1225 13:54:09.466535     224 server.go:10138] [RemoteControl] Resolved target URL: "" (enterprise=false)
+I1225 13:57:00.968207     597 http_helpers.go:974] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x6ef9bfce3ae1a379 ResponseID: 1Cgua6bEIr3e694PrIO-8AI
+I1225 13:57:56.705145     166 server.go:6872] Got signal terminated, shutting down
+I1225 13:57:56.705269     662 server.go:6959] Language server shutting down
+I1225 13:57:56.705521     662 server.go:6528] Deleted discovery file: /home/samu/.gemini/antigravity/daemon/hub_38033.json
+I1225 13:57:56.707431     662 server.go:7036] Waiting for migrations to complete to prevent partial migration state...
+E1225 13:57:56.711246      87 file_watcher.go:194] skipping empty or temp file: 
+E1225 13:57:56.711319      87 file_watcher.go:194] skipping empty or temp file: 
+E1225 13:57:56.711331      87 file_watcher.go:194] skipping empty or temp file: 
+E1225 13:57:56.711344      87 file_watcher.go:194] skipping empty or temp file: 
+E1225 13:57:56.711357      87 file_watcher.go:194] skipping empty or temp file: 
+E1225 13:57:56.711368      87 file_watcher.go:194] skipping empty or temp file: 
+E1225 13:57:56.711377      87 file_watcher.go:194] skipping empty or temp file: 
+E1225 13:57:56.711386      87 file_watcher.go:194] skipping empty or temp file: 
+E1225 13:57:56.711396      87 file_watcher.go:194] skipping empty or temp file: 
+E1225 13:57:56.711408      87 file_watcher.go:194] skipping empty or temp file: 
+E1225 13:57:56.711420      87 file_watcher.go:194] skipping empty or temp file: 
+E1225 13:57:56.711430      87 file_watcher.go:194] skipping empty or temp file: 
+E1225 13:57:56.711439      87 file_watcher.go:194] skipping empty or temp file: 
+E1225 13:57:56.711448      87 file_watcher.go:194] skipping empty or temp file: 
+E1225 13:57:56.711460      87 file_watcher.go:194] skipping empty or temp file: 
+E1225 13:57:56.711472      87 file_watcher.go:194] skipping empty or temp file: 
+E1225 13:57:56.711482      87 file_watcher.go:194] skipping empty or temp file: 
+E1225 13:57:56.711491      87 file_watcher.go:194] skipping empty or temp file: 

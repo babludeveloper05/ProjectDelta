@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+-rw-rw-r--. 1 samu samu   9606 Dec 25 21:02 /home/samu/Downloads/ProjectDelta/public/apple-icon.png
+-rw-rw-r--. 1 samu samu  21337 Dec 25 21:02 /home/samu/Downloads/ProjectDelta/public/icon-192.png
+-rw-rw-r--. 1 samu samu 128164 Dec 25 21:02 /home/samu/Downloads/ProjectDelta/public/icon-512.png
+-rw-rw-r--. 1 samu samu   1827 Dec 25 21:02 /home/samu/Downloads/ProjectDelta/public/icon-dark-32x32.png
+-rw-rw-r--. 1 samu samu   1827 Dec 25 21:02 /home/samu/Downloads/ProjectDelta/public/icon-light-32x32.png
+-rw-rw-r--. 1 samu samu  12063 Dec 25 21:02 /home/samu/Downloads/ProjectDelta/public/icon-maskable-192.png
+-rw-rw-r--. 1 samu samu  11235 Dec 25 21:02 /home/samu/Downloads/ProjectDelta/public/icon-maskable-512.png

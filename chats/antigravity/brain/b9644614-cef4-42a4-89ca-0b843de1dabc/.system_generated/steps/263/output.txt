@@ -1,0 +1,1 @@
+Made 2 replacements in /home/samu/Downloads/ProjectDelta/src/domain/self-stats.ts starting at line 126 (+2/-2 lines).
