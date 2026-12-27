@@ -1,0 +1,12 @@
+{
+  "$schema": "delta.manifest/1",
+  "routes": [
+    { "path": "/", "component": "HomePage" }
+  ],
+  "theme": "/custom/style.css",
+  "debug": true,
+  "files": [
+    "/custom/components/Navbar.js",
+    "/custom/pages/HomePage.js"
+  ]
+}

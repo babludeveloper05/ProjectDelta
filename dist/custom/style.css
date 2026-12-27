@@ -1,0 +1,142 @@
+/* ============================================================================
+   Community Boilerplate — Customizable Styles
+   Edit these CSS variables to brand the app your own.
+   ============================================================================ */
+
+/* Color variables — change these to customize the look */
+:root {
+  --tint-signal: #00d4aa;
+  --tint-signal-foreground: #0a0a0a;
+  --surface-well: #18181b;
+  --cream: #f7f5f0;
+  --cream-foreground: #0a0a0a;
+  --primary: #00d4aa;
+  --primary-foreground: #ffffff;
+  --secondary: #6b7280;
+  --secondary-foreground: #ffffff;
+  --muted: #737373;
+  --muted-foreground: #a3a3a3;
+  --background: #0a0a0a;
+  --foreground: #f4f4f5;
+  --glass: rgba(18, 18, 21, 0.8);
+  --glass-strong: rgba(18, 18, 21, 0.95);
+}
+
+/* General page styling */
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: var(--background);
+  color: var(--foreground);
+  margin: 0;
+  padding: 0;
+}
+
+/* Glass morphism effect */
+.glass {
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Strong glass for cards */
+.glass-strong {
+  background: var(--glass-strong);
+  backdrop-filter: blur(16px);
+}
+
+/* NavBar styling */
+nav {
+  background: var(--surface-well);
+  border-color: var(--muted);
+}
+
+/* Link colors */
+a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--primary);
+}
+
+/* Heading styles */
+h1 {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+h2 {
+  color: var(--foreground);
+  font-weight: 600;
+}
+
+/* Text variants */
+.text-foreground {
+  color: var(--foreground);
+}
+
+.text-muted-foreground {
+  color: var(--muted-foreground);
+}
+
+/* Max width constraints */
+.max-w-2xl {
+  max-width: 42rem;
+}
+
+.max-w-xl {
+  max-width: 36rem;
+}
+
+/* Spacing utilities */
+.p-4 {
+  padding: 1rem;
+}
+
+.p-6 {
+  padding: 1.5rem;
+}
+
+.mb-3 {
+  margin-bottom: 0.75rem;
+}
+
+.mb-4 {
+  margin-bottom: 1rem;
+}
+
+.mt-3 {
+  margin-top: 0.75rem;
+}
+
+.mt-4 {
+  margin-top: 1rem;
+}
+
+.mt-8 {
+  margin-top: 2rem;
+}
+
+/* Responsive */
+.sm\:hidden {
+  display: none @media (min-width: 640px);
+}
+
+.sm\:block {
+  display: block @media (min-width: 640px);
+}
+
+/* Focus states */
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* Reduce motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
